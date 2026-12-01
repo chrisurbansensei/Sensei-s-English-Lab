@@ -1,0 +1,4747 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "Common instructional sense frames, not exhaustive dictionary sense coverage. Preserve multiple senses separately; no prepositional passives are automatically generated.",
+  "status": "Draft lexical and grammatical sense annotation; review before exercise release.",
+  "senses": [
+    {
+      "id": "sense-accept-0",
+      "base": "accept",
+      "frame": "accept a proposal",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-accompany-1",
+      "base": "accompany",
+      "frame": "accompany a visitor",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-acknowledge-2",
+      "base": "acknowledge",
+      "frame": "acknowledge a mistake",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-act-3",
+      "base": "act",
+      "frame": "act responsibly; act on advice",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-activate-4",
+      "base": "activate",
+      "frame": "activate an account",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-add-5",
+      "base": "add",
+      "frame": "add an ingredient",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-admire-6",
+      "base": "admire",
+      "frame": "admire someone's work",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-admit-7",
+      "base": "admit",
+      "frame": "admit a mistake; admit a patient",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-advise-8",
+      "base": "advise",
+      "frame": "advise a client",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-affect-9",
+      "base": "affect",
+      "frame": "affect the outcome",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-agree-10",
+      "base": "agree",
+      "frame": "agree with someone; agree to a proposal",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-annualise-11",
+      "base": "annualise",
+      "frame": "annualise a rate",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-annualize-12",
+      "base": "annualize",
+      "frame": "annualize a rate",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-apply-13",
+      "base": "apply",
+      "frame": "apply pressure",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-apply-14",
+      "base": "apply",
+      "frame": "apply for a job",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-apply-15",
+      "base": "apply",
+      "frame": "apply to a situation",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-appropriate-16",
+      "base": "appropriate",
+      "frame": "appropriate funds",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-arrange-17",
+      "base": "arrange",
+      "frame": "arrange a meeting",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-arrive-18",
+      "base": "arrive",
+      "frame": "arrive at a destination",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-assign-19",
+      "base": "assign",
+      "frame": "assign a task",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-assist-20",
+      "base": "assist",
+      "frame": "assist a customer",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-assist-21",
+      "base": "assist",
+      "frame": "assist with a task",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-associate-22",
+      "base": "associate",
+      "frame": "associate one idea with another",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-associate-23",
+      "base": "associate",
+      "frame": "associate with colleagues",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-assume-24",
+      "base": "assume",
+      "frame": "assume that something is true",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-assume-25",
+      "base": "assume",
+      "frame": "assume responsibility",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-assure-26",
+      "base": "assure",
+      "frame": "assure a customer",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-attach-27",
+      "base": "attach",
+      "frame": "attach a document",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-awake-28",
+      "base": "awake",
+      "frame": "awake from sleep",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-awaken-29",
+      "base": "awaken",
+      "frame": "awaken a sleeping child",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-awaken-30",
+      "base": "awaken",
+      "frame": "awaken early",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-backpack-31",
+      "base": "backpack",
+      "frame": "backpack through Europe",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-be-32",
+      "base": "be",
+      "frame": "be a teacher; be happy; be at home",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Linking/auxiliary BE: person-specific forms; no ordinary passive. Progressive BE limited to temporary behaviour and excluded from generic production."
+    },
+    {
+      "id": "sense-become-33",
+      "base": "become",
+      "frame": "become confident",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-befriend-34",
+      "base": "befriend",
+      "frame": "befriend a newcomer",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-behave-35",
+      "base": "behave",
+      "frame": "behave politely",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-believe-36",
+      "base": "believe",
+      "frame": "believe a claim",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-believe-37",
+      "base": "believe",
+      "frame": "believe in an idea",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-benefit-38",
+      "base": "benefit",
+      "frame": "benefit a community",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-benefit-39",
+      "base": "benefit",
+      "frame": "benefit from a course",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-better-40",
+      "base": "better",
+      "frame": "better one's previous result",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-bring-41",
+      "base": "bring",
+      "frame": "bring a document",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-call-42",
+      "base": "call",
+      "frame": "call a colleague; call a meeting",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-call-43",
+      "base": "call",
+      "frame": "call for help",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-care-44",
+      "base": "care",
+      "frame": "care about someone",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-care-45",
+      "base": "care",
+      "frame": "care for a patient",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-carry-46",
+      "base": "carry",
+      "frame": "carry a bag",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-challenge-47",
+      "base": "challenge",
+      "frame": "challenge an assumption",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-choose-48",
+      "base": "choose",
+      "frame": "choose an option",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-choose-49",
+      "base": "choose",
+      "frame": "choose between options",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-clarify-50",
+      "base": "clarify",
+      "frame": "clarify a point",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-clear-51",
+      "base": "clear",
+      "frame": "clear a table",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-clear-52",
+      "base": "clear",
+      "frame": "the sky clears",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-climb-53",
+      "base": "climb",
+      "frame": "climb a mountain",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-climb-54",
+      "base": "climb",
+      "frame": "climb up slowly",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-close-55",
+      "base": "close",
+      "frame": "close a door",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-close-56",
+      "base": "close",
+      "frame": "the shop closes",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-collect-57",
+      "base": "collect",
+      "frame": "collect data",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-come-58",
+      "base": "come",
+      "frame": "come home",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-commit-59",
+      "base": "commit",
+      "frame": "commit resources; commit a crime",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-commit-60",
+      "base": "commit",
+      "frame": "commit to a plan",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-compensate-61",
+      "base": "compensate",
+      "frame": "compensate a customer",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-compensate-62",
+      "base": "compensate",
+      "frame": "compensate for a shortfall",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-compete-63",
+      "base": "compete",
+      "frame": "compete for a prize",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-complete-64",
+      "base": "complete",
+      "frame": "complete an assignment",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-consist-65",
+      "base": "consist",
+      "frame": "consist of several parts",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-create-66",
+      "base": "create",
+      "frame": "create a resource",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-deaden-67",
+      "base": "deaden",
+      "frame": "deaden a sound",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-decide-68",
+      "base": "decide",
+      "frame": "decide a case",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-decide-69",
+      "base": "decide",
+      "frame": "decide on an option",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-delight-70",
+      "base": "delight",
+      "frame": "delight an audience",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-depend-71",
+      "base": "depend",
+      "frame": "depend on a resource",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-depressurise-72",
+      "base": "depressurise",
+      "frame": "depressurise a chamber",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-depressurize-73",
+      "base": "depressurize",
+      "frame": "depressurize a chamber",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-deprioritise-74",
+      "base": "deprioritise",
+      "frame": "deprioritise a task",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-deprioritize-75",
+      "base": "deprioritize",
+      "frame": "deprioritize a task",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-desire-76",
+      "base": "desire",
+      "frame": "desire a change",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-despair-77",
+      "base": "despair",
+      "frame": "despair of success",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-detach-78",
+      "base": "detach",
+      "frame": "detach a component",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-determine-79",
+      "base": "determine",
+      "frame": "determine the cause",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-die-80",
+      "base": "die",
+      "frame": "die of natural causes",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-differ-81",
+      "base": "differ",
+      "frame": "differ in size",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-differentiate-82",
+      "base": "differentiate",
+      "frame": "differentiate two concepts",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-differentiate-83",
+      "base": "differentiate",
+      "frame": "differentiate between concepts",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-direct-84",
+      "base": "direct",
+      "frame": "direct a film",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-disable-85",
+      "base": "disable",
+      "frame": "disable a feature",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-disagree-86",
+      "base": "disagree",
+      "frame": "disagree with someone",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-disassociate-87",
+      "base": "disassociate",
+      "frame": "disassociate oneself from a group",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-disbelieve-88",
+      "base": "disbelieve",
+      "frame": "disbelieve a claim",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-disclose-89",
+      "base": "disclose",
+      "frame": "disclose information",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-discourage-90",
+      "base": "discourage",
+      "frame": "discourage a participant",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-disengage-91",
+      "base": "disengage",
+      "frame": "disengage a mechanism",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-disengage-92",
+      "base": "disengage",
+      "frame": "disengage from a discussion",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-dislike-93",
+      "base": "dislike",
+      "frame": "dislike a habit",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-disregard-94",
+      "base": "disregard",
+      "frame": "disregard a warning",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-dissociate-95",
+      "base": "dissociate",
+      "frame": "dissociate one idea from another",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-dissociate-96",
+      "base": "dissociate",
+      "frame": "dissociate from a group",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-distance-97",
+      "base": "distance",
+      "frame": "distance oneself from a statement",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-distrust-98",
+      "base": "distrust",
+      "frame": "distrust a source",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-disturb-99",
+      "base": "disturb",
+      "frame": "disturb a neighbour",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-do-100",
+      "base": "do",
+      "frame": "do an assignment",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-dominate-101",
+      "base": "dominate",
+      "frame": "dominate a market",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-donate-102",
+      "base": "donate",
+      "frame": "donate books",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-draw-103",
+      "base": "draw",
+      "frame": "draw a picture",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-draw-104",
+      "base": "draw",
+      "frame": "the teams draw",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-ease-105",
+      "base": "ease",
+      "frame": "ease a restriction",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-ease-106",
+      "base": "ease",
+      "frame": "the pain eases",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-effect-107",
+      "base": "effect",
+      "frame": "effect a change",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-employ-108",
+      "base": "employ",
+      "frame": "employ staff",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-empower-109",
+      "base": "empower",
+      "frame": "empower a learner",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-enable-110",
+      "base": "enable",
+      "frame": "enable access",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-enact-111",
+      "base": "enact",
+      "frame": "enact a law",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-enclose-112",
+      "base": "enclose",
+      "frame": "enclose a document",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-encourage-113",
+      "base": "encourage",
+      "frame": "encourage a pupil",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-end-114",
+      "base": "end",
+      "frame": "end a discussion",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-end-115",
+      "base": "end",
+      "frame": "the meeting ends",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-engage-116",
+      "base": "engage",
+      "frame": "engage a consultant",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-engage-117",
+      "base": "engage",
+      "frame": "engage in a discussion",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-engineer-118",
+      "base": "engineer",
+      "frame": "engineer a solution",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-enlarge-119",
+      "base": "enlarge",
+      "frame": "enlarge a photograph",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-enslave-120",
+      "base": "enslave",
+      "frame": "enslave people",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-ensure-121",
+      "base": "ensure",
+      "frame": "ensure safety",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-entertain-122",
+      "base": "entertain",
+      "frame": "entertain guests",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-enthuse-123",
+      "base": "enthuse",
+      "frame": "enthuse an audience",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-enthuse-124",
+      "base": "enthuse",
+      "frame": "enthuse about a project",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-enumerate-125",
+      "base": "enumerate",
+      "frame": "enumerate the reasons",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-equal-126",
+      "base": "equal",
+      "frame": "equal the total",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-equalise-127",
+      "base": "equalise",
+      "frame": "equalise the scores",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-equalise-128",
+      "base": "equalise",
+      "frame": "a team equalises",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-equalize-129",
+      "base": "equalize",
+      "frame": "equalize the scores",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-equalize-130",
+      "base": "equalize",
+      "frame": "a team equalizes",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-estimate-131",
+      "base": "estimate",
+      "frame": "estimate the cost",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-estrange-132",
+      "base": "estrange",
+      "frame": "estrange a friend",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-evidence-133",
+      "base": "evidence",
+      "frame": "evidence a claim (formal)",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-exaggerate-134",
+      "base": "exaggerate",
+      "frame": "exaggerate a problem",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-exaggerate-135",
+      "base": "exaggerate",
+      "frame": "exaggerate when telling a story",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-except-136",
+      "base": "except",
+      "frame": "except a case from a rule (formal)",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-exclude-137",
+      "base": "exclude",
+      "frame": "exclude an item",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-execute-138",
+      "base": "execute",
+      "frame": "execute a plan",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-expect-139",
+      "base": "expect",
+      "frame": "expect a response",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-expect-140",
+      "base": "expect",
+      "frame": "expect a delivery today (temporary)",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-expend-141",
+      "base": "expend",
+      "frame": "expend resources",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-expose-142",
+      "base": "expose",
+      "frame": "expose a problem",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-express-143",
+      "base": "express",
+      "frame": "express an opinion",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-fall-144",
+      "base": "fall",
+      "frame": "fall to the ground",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-familiarise-145",
+      "base": "familiarise",
+      "frame": "familiarise someone with a procedure",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-familiarize-146",
+      "base": "familiarize",
+      "frame": "familiarize someone with a procedure",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-farm-147",
+      "base": "farm",
+      "frame": "farm land",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-farm-148",
+      "base": "farm",
+      "frame": "farm in the countryside",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-fast-149",
+      "base": "fast",
+      "frame": "fast before a medical test",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-fasten-150",
+      "base": "fasten",
+      "frame": "fasten a seat belt",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-favor-151",
+      "base": "favor",
+      "frame": "favor one option",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-favour-152",
+      "base": "favour",
+      "frame": "favour one option",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-feel-153",
+      "base": "feel",
+      "frame": "feel a sensation",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-feel-154",
+      "base": "feel",
+      "frame": "feel the fabric",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-feel-155",
+      "base": "feel",
+      "frame": "feel better",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-finance-156",
+      "base": "finance",
+      "frame": "finance a project",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-find-157",
+      "base": "find",
+      "frame": "find a solution",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-flood-158",
+      "base": "flood",
+      "frame": "flood an area",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-flood-159",
+      "base": "flood",
+      "frame": "the river floods",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-fly-160",
+      "base": "fly",
+      "frame": "fly an aircraft",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-fly-161",
+      "base": "fly",
+      "frame": "fly to London",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-focus-162",
+      "base": "focus",
+      "frame": "focus a camera",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-focus-163",
+      "base": "focus",
+      "frame": "focus on a task",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-forget-164",
+      "base": "forget",
+      "frame": "forget a name",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-form-165",
+      "base": "form",
+      "frame": "form a group",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-form-166",
+      "base": "form",
+      "frame": "a crowd forms",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-formalise-167",
+      "base": "formalise",
+      "frame": "formalise an agreement",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-formalize-168",
+      "base": "formalize",
+      "frame": "formalize an agreement",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-freshen-169",
+      "base": "freshen",
+      "frame": "freshen the room",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-further-170",
+      "base": "further",
+      "frame": "further a cause",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-gain-171",
+      "base": "gain",
+      "frame": "gain experience",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-gift-172",
+      "base": "gift",
+      "frame": "gift someone a book",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-give-173",
+      "base": "give",
+      "frame": "give a prize",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-glorify-174",
+      "base": "glorify",
+      "frame": "glorify an event",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-graduate-175",
+      "base": "graduate",
+      "frame": "graduate from university",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-grow-176",
+      "base": "grow",
+      "frame": "grow vegetables",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-grow-177",
+      "base": "grow",
+      "frame": "grow taller",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-hand-178",
+      "base": "hand",
+      "frame": "hand someone a form",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-handle-179",
+      "base": "handle",
+      "frame": "handle a complaint",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-hang-180",
+      "base": "hang",
+      "frame": "hang a picture",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-hang-181",
+      "base": "hang",
+      "frame": "hang from a hook",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-harm-182",
+      "base": "harm",
+      "frame": "harm the environment",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-hazard-183",
+      "base": "hazard",
+      "frame": "hazard a guess",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-heat-184",
+      "base": "heat",
+      "frame": "heat water",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-heighten-185",
+      "base": "heighten",
+      "frame": "heighten awareness",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-help-186",
+      "base": "help",
+      "frame": "help a student",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-help-187",
+      "base": "help",
+      "frame": "help with a task",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-hide-188",
+      "base": "hide",
+      "frame": "hide an object",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-hide-189",
+      "base": "hide",
+      "frame": "hide behind a door",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-highlight-190",
+      "base": "highlight",
+      "frame": "highlight a point",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-hope-191",
+      "base": "hope",
+      "frame": "hope for a reply",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-idealise-192",
+      "base": "idealise",
+      "frame": "idealise the past",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-idealize-193",
+      "base": "idealize",
+      "frame": "idealize the past",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-identify-194",
+      "base": "identify",
+      "frame": "identify a species",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-imagine-195",
+      "base": "imagine",
+      "frame": "imagine a scene",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-immobilise-196",
+      "base": "immobilise",
+      "frame": "immobilise a limb",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-immobilize-197",
+      "base": "immobilize",
+      "frame": "immobilize a limb",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-impoverish-198",
+      "base": "impoverish",
+      "frame": "impoverish a community",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-impress-199",
+      "base": "impress",
+      "frame": "impress an audience",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-include-200",
+      "base": "include",
+      "frame": "include several sections",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-include-201",
+      "base": "include",
+      "frame": "include a new item",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-incorporate-202",
+      "base": "incorporate",
+      "frame": "incorporate a change",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-industrialise-203",
+      "base": "industrialise",
+      "frame": "industrialise an economy",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-industrialise-204",
+      "base": "industrialise",
+      "frame": "an economy industrialises",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-industrialize-205",
+      "base": "industrialize",
+      "frame": "industrialize an economy",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-industrialize-206",
+      "base": "industrialize",
+      "frame": "an economy industrializes",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-influence-207",
+      "base": "influence",
+      "frame": "influence a decision",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-initial-208",
+      "base": "initial",
+      "frame": "initial a document",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-initiate-209",
+      "base": "initiate",
+      "frame": "initiate a process",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-interact-210",
+      "base": "interact",
+      "frame": "interact with others",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-interest-211",
+      "base": "interest",
+      "frame": "interest a reader",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-invest-212",
+      "base": "invest",
+      "frame": "invest money",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-invest-213",
+      "base": "invest",
+      "frame": "invest in a business",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-judge-214",
+      "base": "judge",
+      "frame": "judge a competition",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-justify-215",
+      "base": "justify",
+      "frame": "justify a decision",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-keep-216",
+      "base": "keep",
+      "frame": "keep a record",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-know-217",
+      "base": "know",
+      "frame": "know the answer",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-label-218",
+      "base": "label",
+      "frame": "label an object",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-lay-219",
+      "base": "lay",
+      "frame": "lay the table",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-lead-220",
+      "base": "lead",
+      "frame": "lead a team",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-lead-221",
+      "base": "lead",
+      "frame": "lead to a result",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-lie-222",
+      "base": "lie",
+      "frame": "lie on a bed; lie about an event",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-like-223",
+      "base": "like",
+      "frame": "like a song",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-live-224",
+      "base": "live",
+      "frame": "live in Salzburg",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-live-225",
+      "base": "live",
+      "frame": "live a fulfilling life (restricted direct-object sense)",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-localise-226",
+      "base": "localise",
+      "frame": "localise a product",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-localize-227",
+      "base": "localize",
+      "frame": "localize a product",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-locate-228",
+      "base": "locate",
+      "frame": "locate a building",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-lose-229",
+      "base": "lose",
+      "frame": "lose a key",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-make-230",
+      "base": "make",
+      "frame": "make a model",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-manage-231",
+      "base": "manage",
+      "frame": "manage a team",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-manage-232",
+      "base": "manage",
+      "frame": "manage without help",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-mean-233",
+      "base": "mean",
+      "frame": "mean something; mean a particular thing",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-meet-234",
+      "base": "meet",
+      "frame": "meet a deadline",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-meet-235",
+      "base": "meet",
+      "frame": "meet with friends",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-misappropriate-236",
+      "base": "misappropriate",
+      "frame": "misappropriate funds",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-misbehave-237",
+      "base": "misbehave",
+      "frame": "misbehave in class",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-misidentify-238",
+      "base": "misidentify",
+      "frame": "misidentify a species",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-misjudge-239",
+      "base": "misjudge",
+      "frame": "misjudge a distance",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-mislead-240",
+      "base": "mislead",
+      "frame": "mislead a reader",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-mismanage-241",
+      "base": "mismanage",
+      "frame": "mismanage a project",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-misread-242",
+      "base": "misread",
+      "frame": "misread a message",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-mistake-243",
+      "base": "mistake",
+      "frame": "mistake one person for another",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-mistrust-244",
+      "base": "mistrust",
+      "frame": "mistrust a claim",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-misuse-245",
+      "base": "misuse",
+      "frame": "misuse a resource",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-mix-246",
+      "base": "mix",
+      "frame": "mix ingredients",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-mix-247",
+      "base": "mix",
+      "frame": "mix with others",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-mobilise-248",
+      "base": "mobilise",
+      "frame": "mobilise resources",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-mobilize-249",
+      "base": "mobilize",
+      "frame": "mobilize resources",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-name-250",
+      "base": "name",
+      "frame": "name a person",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-near-251",
+      "base": "near",
+      "frame": "near the destination (passive unnatural)",
+      "valency": "transitive",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-necessitate-252",
+      "base": "necessitate",
+      "frame": "necessitate a change",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-need-253",
+      "base": "need",
+      "frame": "need help",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-negotiate-254",
+      "base": "negotiate",
+      "frame": "negotiate a contract",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-negotiate-255",
+      "base": "negotiate",
+      "frame": "negotiate with a partner",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-notice-256",
+      "base": "notice",
+      "frame": "notice a change",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-number-257",
+      "base": "number",
+      "frame": "number the pages",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-number-258",
+      "base": "number",
+      "frame": "the group numbers fifty (numerical sense)",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-observe-259",
+      "base": "observe",
+      "frame": "observe a process",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-obsess-260",
+      "base": "obsess",
+      "frame": "obsess over an issue",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-occasion-261",
+      "base": "occasion",
+      "frame": "occasion a delay (formal)",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-open-262",
+      "base": "open",
+      "frame": "open a window",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-open-263",
+      "base": "open",
+      "frame": "the store opens",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-oppose-264",
+      "base": "oppose",
+      "frame": "oppose a proposal",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-order-265",
+      "base": "order",
+      "frame": "order a meal",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-organise-266",
+      "base": "organise",
+      "frame": "organise an event",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-organize-267",
+      "base": "organize",
+      "frame": "organize an event",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-originate-268",
+      "base": "originate",
+      "frame": "originate in a region",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-originate-269",
+      "base": "originate",
+      "frame": "originate a proposal",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-outgrow-270",
+      "base": "outgrow",
+      "frame": "outgrow one's clothes",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-outlive-271",
+      "base": "outlive",
+      "frame": "outlive a relative",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-outweigh-272",
+      "base": "outweigh",
+      "frame": "outweigh the disadvantages",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-overdo-273",
+      "base": "overdo",
+      "frame": "overdo a workout",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overdraw-274",
+      "base": "overdraw",
+      "frame": "overdraw an account",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overestimate-275",
+      "base": "overestimate",
+      "frame": "overestimate the cost",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overexpose-276",
+      "base": "overexpose",
+      "frame": "overexpose a photograph",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overgrow-277",
+      "base": "overgrow",
+      "frame": "vegetation overgrows a path",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overheat-278",
+      "base": "overheat",
+      "frame": "overheat a component",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overheat-279",
+      "base": "overheat",
+      "frame": "the engine overheats",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overpower-280",
+      "base": "overpower",
+      "frame": "overpower an opponent",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-oversimplify-281",
+      "base": "oversimplify",
+      "frame": "oversimplify a problem",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-oversleep-282",
+      "base": "oversleep",
+      "frame": "oversleep on a weekday",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overtake-283",
+      "base": "overtake",
+      "frame": "overtake a vehicle",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overuse-284",
+      "base": "overuse",
+      "frame": "overuse a phrase",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-parent-285",
+      "base": "parent",
+      "frame": "parent a child",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-participate-286",
+      "base": "participate",
+      "frame": "participate in a course",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-pay-287",
+      "base": "pay",
+      "frame": "pay a bill",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-pay-288",
+      "base": "pay",
+      "frame": "pay for a purchase",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-perceive-289",
+      "base": "perceive",
+      "frame": "perceive a difference",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-perform-290",
+      "base": "perform",
+      "frame": "perform a task",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-perform-291",
+      "base": "perform",
+      "frame": "perform on stage",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-personalise-292",
+      "base": "personalise",
+      "frame": "personalise a message",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-personalize-293",
+      "base": "personalize",
+      "frame": "personalize a message",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-personify-294",
+      "base": "personify",
+      "frame": "personify an abstract idea",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-plan-295",
+      "base": "plan",
+      "frame": "plan a trip",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-plan-296",
+      "base": "plan",
+      "frame": "plan for an event",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-pollute-297",
+      "base": "pollute",
+      "frame": "pollute the air",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-power-298",
+      "base": "power",
+      "frame": "power a device",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-practice-299",
+      "base": "practice",
+      "frame": "practice a skill",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-practice-300",
+      "base": "practice",
+      "frame": "practice regularly",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-practise-301",
+      "base": "practise",
+      "frame": "practise a skill",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-practise-302",
+      "base": "practise",
+      "frame": "practise regularly",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-predetermine-303",
+      "base": "predetermine",
+      "frame": "predetermine a result",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-predict-304",
+      "base": "predict",
+      "frame": "predict an outcome",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-predominate-305",
+      "base": "predominate",
+      "frame": "predominate in a region",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-prefer-306",
+      "base": "prefer",
+      "frame": "prefer a choice",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-prepay-307",
+      "base": "prepay",
+      "frame": "prepay a fee",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-present-308",
+      "base": "present",
+      "frame": "present a report",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-press-309",
+      "base": "press",
+      "frame": "press a button",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-press-310",
+      "base": "press",
+      "frame": "press for reform",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-pressure-311",
+      "base": "pressure",
+      "frame": "pressure someone into acting",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-pressurise-312",
+      "base": "pressurise",
+      "frame": "pressurise a vessel",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-pressurize-313",
+      "base": "pressurize",
+      "frame": "pressurize a vessel",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-prime-314",
+      "base": "prime",
+      "frame": "prime a surface",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-prioritise-315",
+      "base": "prioritise",
+      "frame": "prioritise a task",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-prioritize-316",
+      "base": "prioritize",
+      "frame": "prioritize a task",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-produce-317",
+      "base": "produce",
+      "frame": "produce a product",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-profess-318",
+      "base": "profess",
+      "frame": "profess ignorance",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-professionalise-319",
+      "base": "professionalise",
+      "frame": "professionalise a service",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-professionalize-320",
+      "base": "professionalize",
+      "frame": "professionalize a service",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-promote-321",
+      "base": "promote",
+      "frame": "promote a product",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-protect-322",
+      "base": "protect",
+      "frame": "protect a habitat",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-provide-323",
+      "base": "provide",
+      "frame": "provide information",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-quicken-324",
+      "base": "quicken",
+      "frame": "quicken the pace",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-quicken-325",
+      "base": "quicken",
+      "frame": "the pulse quickens",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-raise-326",
+      "base": "raise",
+      "frame": "raise a question",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-range-327",
+      "base": "range",
+      "frame": "range from one value to another",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-re-employ-328",
+      "base": "re-employ",
+      "frame": "re-employ a worker",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-react-329",
+      "base": "react",
+      "frame": "react to a change",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reactivate-330",
+      "base": "reactivate",
+      "frame": "reactivate an account",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-read-331",
+      "base": "read",
+      "frame": "read a report",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-read-332",
+      "base": "read",
+      "frame": "read for pleasure",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reapply-333",
+      "base": "reapply",
+      "frame": "reapply a coating",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reapply-334",
+      "base": "reapply",
+      "frame": "reapply for a position",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-rearrange-335",
+      "base": "rearrange",
+      "frame": "rearrange a room",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reassign-336",
+      "base": "reassign",
+      "frame": "reassign a task",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reassure-337",
+      "base": "reassure",
+      "frame": "reassure a patient",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reattach-338",
+      "base": "reattach",
+      "frame": "reattach a component",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-recall-339",
+      "base": "recall",
+      "frame": "recall a memory",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-recall-340",
+      "base": "recall",
+      "frame": "recall a product",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-recognise-341",
+      "base": "recognise",
+      "frame": "recognise a face",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-recognize-342",
+      "base": "recognize",
+      "frame": "recognize a face",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-recollect-343",
+      "base": "recollect",
+      "frame": "recollect an event",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-recommend-344",
+      "base": "recommend",
+      "frame": "recommend a book",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-recreate-345",
+      "base": "recreate",
+      "frame": "recreate a scene",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-recruit-346",
+      "base": "recruit",
+      "frame": "recruit staff",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-redirect-347",
+      "base": "redirect",
+      "frame": "redirect traffic",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-redo-348",
+      "base": "redo",
+      "frame": "redo an assignment",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-redraw-349",
+      "base": "redraw",
+      "frame": "redraw a diagram",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reemploy-350",
+      "base": "reemploy",
+      "frame": "reemploy a worker",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-refer-351",
+      "base": "refer",
+      "frame": "refer a patient",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-refer-352",
+      "base": "refer",
+      "frame": "refer to a source",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-refinance-353",
+      "base": "refinance",
+      "frame": "refinance a loan",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-refocus-354",
+      "base": "refocus",
+      "frame": "refocus a camera",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-refocus-355",
+      "base": "refocus",
+      "frame": "refocus on a goal",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reform-356",
+      "base": "reform",
+      "frame": "reform a system",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reform-357",
+      "base": "reform",
+      "frame": "reform one's behaviour",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-refresh-358",
+      "base": "refresh",
+      "frame": "refresh a page",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-refuse-359",
+      "base": "refuse",
+      "frame": "refuse an offer",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-refuse-360",
+      "base": "refuse",
+      "frame": "refuse to cooperate",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-regard-361",
+      "base": "regard",
+      "frame": "regard something as valuable",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-regrow-362",
+      "base": "regrow",
+      "frame": "regrow a plant",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-regrow-363",
+      "base": "regrow",
+      "frame": "hair regrows",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reinitiate-364",
+      "base": "reinitiate",
+      "frame": "reinitiate a process",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reinvest-365",
+      "base": "reinvest",
+      "frame": "reinvest profits",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-relabel-366",
+      "base": "relabel",
+      "frame": "relabel a container",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-relax-367",
+      "base": "relax",
+      "frame": "relax a restriction",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-relax-368",
+      "base": "relax",
+      "frame": "relax after work",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-relive-369",
+      "base": "relive",
+      "frame": "relive a memory",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-relocate-370",
+      "base": "relocate",
+      "frame": "relocate a business",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-relocate-371",
+      "base": "relocate",
+      "frame": "relocate to another city",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-remake-372",
+      "base": "remake",
+      "frame": "remake a film",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-remark-373",
+      "base": "remark",
+      "frame": "remark that something has changed (clause complement; ordinary direct passive limited)",
+      "valency": "transitive",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-rename-374",
+      "base": "rename",
+      "frame": "rename a file",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-renegotiate-375",
+      "base": "renegotiate",
+      "frame": "renegotiate a contract",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-renew-376",
+      "base": "renew",
+      "frame": "renew a subscription",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reopen-377",
+      "base": "reopen",
+      "frame": "reopen a case",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reopen-378",
+      "base": "reopen",
+      "frame": "the shop reopens",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reorder-379",
+      "base": "reorder",
+      "frame": "reorder items",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reorganise-380",
+      "base": "reorganise",
+      "frame": "reorganise a room",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reorganize-381",
+      "base": "reorganize",
+      "frame": "reorganize a room",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-repay-382",
+      "base": "repay",
+      "frame": "repay a loan",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-repeat-383",
+      "base": "repeat",
+      "frame": "repeat a question",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-replan-384",
+      "base": "replan",
+      "frame": "replan a journey",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-represent-385",
+      "base": "represent",
+      "frame": "represent a concept",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-represent-386",
+      "base": "represent",
+      "frame": "represent a client",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reproduce-387",
+      "base": "reproduce",
+      "frame": "reproduce an image",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reproduce-388",
+      "base": "reproduce",
+      "frame": "organisms reproduce",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-require-389",
+      "base": "require",
+      "frame": "require approval",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-reread-390",
+      "base": "reread",
+      "frame": "reread a letter",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-restart-391",
+      "base": "restart",
+      "frame": "restart a device",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-restart-392",
+      "base": "restart",
+      "frame": "the system restarts",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-retake-393",
+      "base": "retake",
+      "frame": "retake an exam",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reteach-394",
+      "base": "reteach",
+      "frame": "reteach a concept",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-rethink-395",
+      "base": "rethink",
+      "frame": "rethink a strategy",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-reuse-396",
+      "base": "reuse",
+      "frame": "reuse a container",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-rewrite-397",
+      "base": "rewrite",
+      "frame": "rewrite a text",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-rise-398",
+      "base": "rise",
+      "frame": "rise above a level",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-say-399",
+      "base": "say",
+      "frame": "say something",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-secure-400",
+      "base": "secure",
+      "frame": "secure a position",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-serve-401",
+      "base": "serve",
+      "frame": "serve a meal",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-serve-402",
+      "base": "serve",
+      "frame": "serve on a committee",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-sight-403",
+      "base": "sight",
+      "frame": "sight a ship",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-signify-404",
+      "base": "signify",
+      "frame": "signify a change",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-silence-405",
+      "base": "silence",
+      "frame": "silence an alarm",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-simplify-406",
+      "base": "simplify",
+      "frame": "simplify an explanation",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-slave-407",
+      "base": "slave",
+      "frame": "slave away at a task",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-sleep-408",
+      "base": "sleep",
+      "frame": "sleep through the night",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-socialise-409",
+      "base": "socialise",
+      "frame": "socialise with friends",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-socialise-410",
+      "base": "socialise",
+      "frame": "socialise a child",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-socialize-411",
+      "base": "socialize",
+      "frame": "socialize with friends",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-socialize-412",
+      "base": "socialize",
+      "frame": "socialize a child",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-sole-413",
+      "base": "sole",
+      "frame": "sole a shoe (specialised)",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-speak-414",
+      "base": "speak",
+      "frame": "speak a language",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-speak-415",
+      "base": "speak",
+      "frame": "speak to someone",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-specialise-416",
+      "base": "specialise",
+      "frame": "specialise in biology",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-specialize-417",
+      "base": "specialize",
+      "frame": "specialize in biology",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-specify-418",
+      "base": "specify",
+      "frame": "specify a requirement",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-start-419",
+      "base": "start",
+      "frame": "start a project",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-start-420",
+      "base": "start",
+      "frame": "the class starts",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-strengthen-421",
+      "base": "strengthen",
+      "frame": "strengthen a structure",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-strengthen-422",
+      "base": "strengthen",
+      "frame": "the wind strengthens",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-suppose-423",
+      "base": "suppose",
+      "frame": "suppose that something is true",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-surprise-424",
+      "base": "surprise",
+      "frame": "surprise a friend",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-surround-425",
+      "base": "surround",
+      "frame": "surround a building",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-surround-426",
+      "base": "surround",
+      "frame": "surround a suspect",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-survey-427",
+      "base": "survey",
+      "frame": "survey a population",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-suspect-428",
+      "base": "suspect",
+      "frame": "suspect a motive",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-sweep-429",
+      "base": "sweep",
+      "frame": "sweep the floor",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-sweep-430",
+      "base": "sweep",
+      "frame": "sweep through an area",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-take-431",
+      "base": "take",
+      "frame": "take a photograph",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-teach-432",
+      "base": "teach",
+      "frame": "teach a subject",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-think-433",
+      "base": "think",
+      "frame": "think about a problem",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-think-434",
+      "base": "think",
+      "frame": "think that something is true (clause complement)",
+      "valency": "transitive",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-transport-435",
+      "base": "transport",
+      "frame": "transport goods",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-trust-436",
+      "base": "trust",
+      "frame": "trust a colleague",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-underestimate-437",
+      "base": "underestimate",
+      "frame": "underestimate the cost",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-underexpose-438",
+      "base": "underexpose",
+      "frame": "underexpose an image",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-undertake-439",
+      "base": "undertake",
+      "frame": "undertake a task",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-underwrite-440",
+      "base": "underwrite",
+      "frame": "underwrite a risk",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-undo-441",
+      "base": "undo",
+      "frame": "undo a change",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-unfasten-442",
+      "base": "unfasten",
+      "frame": "unfasten a seat belt",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-use-443",
+      "base": "use",
+      "frame": "use a tool",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-vacate-444",
+      "base": "vacate",
+      "frame": "vacate a room",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-volunteer-445",
+      "base": "volunteer",
+      "frame": "volunteer information",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-volunteer-446",
+      "base": "volunteer",
+      "frame": "volunteer for a task",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-wake-447",
+      "base": "wake",
+      "frame": "wake a child",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-wake-448",
+      "base": "wake",
+      "frame": "wake early",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-waken-449",
+      "base": "waken",
+      "frame": "waken a sleeper",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-waken-450",
+      "base": "waken",
+      "frame": "waken at dawn",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-walk-451",
+      "base": "walk",
+      "frame": "walk a dog",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-walk-452",
+      "base": "walk",
+      "frame": "walk to school",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-weigh-453",
+      "base": "weigh",
+      "frame": "weigh an object",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-weigh-454",
+      "base": "weigh",
+      "frame": "weigh five kilograms",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": false,
+      "status": "editorial_first_pass",
+      "notes": "Stative sense: exclude generic progressive. Other senses may differ."
+    },
+    {
+      "id": "sense-weight-455",
+      "base": "weight",
+      "frame": "weight the scores",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-withdraw-456",
+      "base": "withdraw",
+      "frame": "withdraw an application",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-withdraw-457",
+      "base": "withdraw",
+      "frame": "withdraw from a competition",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-write-458",
+      "base": "write",
+      "frame": "write a letter",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-write-459",
+      "base": "write",
+      "frame": "write for a living",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-deactivate-460",
+      "base": "deactivate",
+      "frame": "deactivate a device",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-deindustrialise-461",
+      "base": "deindustrialise",
+      "frame": "deindustrialise a region",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-deindustrialize-462",
+      "base": "deindustrialize",
+      "frame": "deindustrialize a region",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-depersonalise-463",
+      "base": "depersonalise",
+      "frame": "depersonalise a message",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-depersonalize-464",
+      "base": "depersonalize",
+      "frame": "depersonalize a message",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-disempower-465",
+      "base": "disempower",
+      "frame": "disempower a group",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-misdirect-466",
+      "base": "misdirect",
+      "frame": "misdirect a letter",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-misrepresent-467",
+      "base": "misrepresent",
+      "frame": "misrepresent a fact",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-underperform-468",
+      "base": "underperform",
+      "frame": "underperform in an exam",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-overperform-469",
+      "base": "overperform",
+      "frame": "overperform against a target",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-unpack-470",
+      "base": "unpack",
+      "frame": "unpack a bag",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-repack-471",
+      "base": "repack",
+      "frame": "repack a bag",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-disagree-472",
+      "base": "disagree",
+      "frame": "disagree with a colleague during a debate",
+      "valency": "intransitive_or_linking",
+      "passiveAllowed": false,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    },
+    {
+      "id": "sense-misapply-473",
+      "base": "misapply",
+      "frame": "misapply a rule",
+      "valency": "transitive",
+      "passiveAllowed": true,
+      "progressiveAllowed": true,
+      "status": "editorial_first_pass",
+      "notes": null
+    }
+  ]
+}

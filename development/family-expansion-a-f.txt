@@ -1,0 +1,115 @@
+# Additions to lexical review groups 0–113; same field order. Sense-dependent and specialised items require lexical QA.
+0|enablement:U:A; incapacity/incapacities:B:A; capacity/capacities:B:A|enabling|incapably||inability; incapacity||be capable of doing; inability to
+1|academician/academicians:C:P; academics:plural:X|non-academic|||non-academic||academic research; academic year; academic qualifications
+2|acceptor/acceptors:C:P/K|acceptable; accepting|||non-acceptance; unaccepted||accept that; acceptable to; acceptance of
+3||accompanying|||||accompanying documents; piano accompaniment
+4||precise (related synonym|||||accurate estimate; accuracy of
+5||acknowledging|||||acknowledge that; acknowledgement of
+6|activation:U:E; activist/activists:C:P; actor/actors:C:P; actress/actresses:C:P; inaction:U:A; reaction/reactions:B:E; interaction/interactions:B:E; overactivity:U:A|activated; interactive; reactive; proactive; inactive|interactively; proactively; reactively|react; interact; enact; reactivate|inactively; inaction; deactivation||act on; act as; take part in an activity; active role; activate an account
+7||added; additive|||||add up to; add something to; added value
+8||admired|||||admire the way; look on in admiration
+9|admissibility:U:A|admissible; inadmissible|||inadmissibility||admit someone to; admission to; admit that
+10||adult-only|||||reach adulthood; adult education
+11||ill-advised; well-advised|||unadvised (rare; omit)||seek advice; follow advice; a piece of advice; advise on
+12||affecting; unaffectionate|||unaffectionate||be affected by; feel affection for
+13|disagreement/disagreements:B:A|agreed; disagreeable|disagreeably|disagree|disagreeably||agree to do; come to an agreement; agree upon
+14||annualised; annualized||annualise; annualize|||annual leave; annual income
+15||anthropological|||||social anthropology; anthropological research
+16|applicability:U:A; reapplication/reapplications:B:E|applicable; applied; unapplied||reapply|unapplied||apply pressure; apply yourself; job application
+17|misappropriation/misappropriations:B:E; inappropriateness:U:A|inappropriate|inappropriately|misappropriate|inappropriateness||appropriate to; appropriate for; misappropriation of funds
+18|rearrangement/rearrangements:B:E|rearranged|||||arrange to do; arrange a meeting
+19|||||||on arrival; arrival time; arrive on time
+20|reassignment/reassignments:B:E|assigned; reassigned|||||assign someone to; assignment of duties
+21||assistive|||||assistant manager; assistance with; come to someone's assistance
+22|dissociation:U:A; associativity:U:A|disassociated; dissociated||dissociate; disassociate|unassociated||association with; associated with
+23||assumable (specialised)|||||assume that; on the assumption that
+24|reassurance/reassurances:B:A|reassured; reassuring|assuredly||||rest assured; reassure someone about
+25||attachable; detached||reattach|unattached||attach a file; detached from
+26|unavailability:U:A||||||make available; subject to availability
+27||wakeful; waking|||||wake someone up; awaken to; waking hours
+28|self-awareness:U:A|self-aware|||||become aware of; awareness of
+29|backpacking:U:E||||||backpacking trip; carry a backpack
+30||existent (unrelated|||||come into being; be used to; be going to; become of
+31||behavioural; behavioral|behaviourally; behaviorally||||behave badly; well behaved; behavioural patterns
+32|unbelief:U:A|unbelievable; unbelieving|unbelievably|disbelieve|unbelieving||believe that; believe it or not; belief in
+33||benefited; benefitted|||||benefit greatly; mutual benefit; benefit from doing
+34|bigness:U:A||||||big picture; big enough
+35|upbringing:U:A||||||bring about change; bring along; bring forward; bring someone up
+36|calling/callings:C:A; callback/callbacks:C:E|called; so-called|||||call on; call out; call up; call it a day; a phone call
+37|carelessness:U:A; caretaker/caretakers:C:P; caregiving:U:E|uncaring; careless|carelessly||uncaring; carelessness||care for someone; take care; with care
+38|carry-on/carry-ons:C:K (luggage); carrying:U:E|carry-on|||||carry a risk; carry weight; carry through
+39|assurance/assurances:B:A (separate family; do not merge)|||ensure; reassure (linked, not identical)|uncertain; uncertainly||be sure of; be sure to; for sure; beyond doubt (separate phrase)
+40||challenged|||||challenge someone to; face a challenge
+41|childcare:U:E; childishness:U:A|childless|||||child development; child protection
+42||choosy|||||choice of; choose to; freedom of choice
+43|clearing/clearings:C:K; clarification/clarifications:B:E|clear-cut; clarified||clarify|unclear||clear the air; clear away; clear out; clarification of
+44|climbing:U:E|climbable|||||climb down; climb a mountain; climbing wall
+45|enclosure/enclosures:C:K; disclosure/disclosures:B:E|enclosed; disclosed|||undisclosed||close up; close by; close at hand; close a case
+46|collectivity:U:A; collectiveness:U:A|collected; uncollected||recollect|uncollected||collect evidence; collect oneself; collective effort
+47|comeback/comebacks:C:E||||||come back; come in; come out; come to; come true; come down to; come into force
+48|committal:U:E|committed|||non-committal; uncommitted||commit oneself to; commit to doing; long-term commitment
+49|||||||committee meeting; committee chair; sit on a committee
+50|commoner/commoners:C:P; commonness:U:A|commonplace|||||common sense; common knowledge; have something in common
+51|compensator/compensators:C:K|compensated|||||compensation for; claim compensation
+52||competing; noncompetitive|||noncompetitive||competitive advantage; fierce competition; enter a competition
+53||completed; incomplete|||||complete a course; completion of; complete set
+54|inconsistency/inconsistencies:B:A|inconsistent|inconsistently||||consistent results; consist mainly of
+55|incorporation:U:E; corporatism:U:X|incorporated|||||corporate culture; incorporated into
+56||discouraged; discouraged; courageous|discouragingly||||courage to; lose courage; discourage someone from
+57|recreation:U:E (creating again, separate leisure sense); creative/creatives:C:P|created; recreative (rare; omit)|||||creative work; creation of; create a problem
+58|deadline/deadlines:C:A; deadlock/deadlocks:C:A|deathly; deathless|dead; deathly|deaden||deadlier/deadliest|dead end; drop dead; die down; die away; die for; death toll
+59|indecisiveness:U:A; indecision:U:A|indecisive|indecisively||||decide to; decide against; decision-making
+60||delighting; delighted|||||delighted to; delight in
+61|independence:U:X; dependability:U:A; interdependence:U:A|interdependent; dependable; independent|dependably||undependability||depend upon; independent of; financial independence
+62|desirability:U:A; undesirability:U:A|undesirable|desirably||||desire to; highly desirable
+63|desperateness:U:A (less common)||||||desperate to; despair at
+64|indetermination:U:A (rare; omit)|determinable; undetermined||predetermine|predetermined||determine the cause; determination to
+65|differentiation:U:E; differential/differentials:C:A|differential; differentiated|differentially|differentiate|undifferentiated||make a difference; differ in; differentiate between
+66|redirection:U:E; directness:U:A; indirectness:U:A|directed; indirect|indirectly||||directly to; direct someone to; direction of travel
+67||distanced|||||keep one's distance; distant relative
+68||disturbed; undisturbed|||||disturb someone's sleep; emotional disturbance
+69|undoing:U:E; deed/deeds:C:E (related)|undone||overdo/overdid/overdone|overdone||do up; do over; do with; do one's homework; do the dishes
+70|dominator/dominators:C:P (less common)||||||dominate over; dominant role; political domination
+71||donated|||||make a donation; donate blood; donor organ
+72|withdrawal/withdrawals:B:E; drawback/drawbacks:C:A|withdrawn||withdraw/withdrew/withdrawn; overdraw/overdrew/overdrawn|overdrawn||draw attention to; draw a line; draw near; draw back
+73||overdue|||overdue||due for; due to arrive; overdue payment
+74||duty-free|||||off duty; duty of care; duty-free shop
+75|easiness:U:A (less common); unease:U:A|uneasy|uneasily||||ease off; ease into; ease of use; with ease
+76|ineffectiveness:U:A|effectual; ineffectual|effectually; ineffectually||ineffectual||in effect; put into effect; side effect; effective against
+77||emotive; emotionally charged|unemotionally||unemotionally||emotional intelligence; emotional support
+78|unemployment:U:A; employability:U:A; self-employment:U:A|self-employed; unemployed; employable||re-employ; reemploy|unemployability||employ a method; gain employment; unemployed person
+79||ending; unending|||||end in; end with; come to an end; end of the day
+80||disengaged||disengage|disengagement||engage with; engaged in; engagement ring; public engagement
+81||engineering (attributive noun)|||||mechanical engineering; reverse engineer; engineer a solution
+82|slaveholding:U:X; slave trade:U:X (compound)|enslaving|||||slave trade; abolition of slavery; escape slavery
+83||entertained|||||entertain an idea; entertaining story
+84||enthused||enthuse|unenthused||enthusiasm for; full of enthusiasm
+85|equalisation/equalization:U:E; equaliser/equalizer:C:K|equalising; equalizing|||||equal rights; equality of opportunity; equal in
+86||inessential|||||essential for; absolutely essential
+87|overestimate/overestimates:C:A; underestimate/underestimates:C:A|estimated||overestimate; underestimate|overestimated; underestimated||estimate at; estimated cost
+88||evidenced|||||provide evidence; evidence for; in evidence
+89||exaggerated|||||grossly exaggerated; without exaggeration
+90||exceptionable (formal); excepted|||unexceptionable (formal)||take exception to; exceptional circumstances; no exception
+91|exclusivity:U:A|exclusionary|||||mutually exclusive
+92||executable; executed|||unexecuted||execute instructions; execution of a plan
+93||unexpected|||||expect someone to; contrary to expectations
+94|expenditure/expenditures:B:A (linked branch)|expended||expend|||incur expenses; living expenses
+95||overexposed; underexposed||overexpose; underexpose|overexposure; underexposure||expose a problem; exposure to sunlight
+96||expressible; expressionless|inexpressibly||expressionless; inexpressibly||express concern; freedom of expression; express oneself
+97||fallen|||||fall out; fall through; fall short of; fall asleep; fall in love
+98|familiarisation/familiarization:U:E|unfamiliar|||||familiarise yourself with; become familiar with
+99||further (additional sense)|further|further|||far away; by far; further education
+100||farming (attributive noun)|||||farm land; dairy farmer; farming industry
+101||fast-paced||fasten; unfasten|unfastened||fast track; hold fast; fasten a seat belt (separate sense)
+102|favouritism:U:A; favoritism:U:A|favoured; favored|unfavorably||unfavoured; unfavored; unfavorably||favourite food; favour someone over; in someone's favour
+103||unfeeling|||unfeeling||feel at home; feel up to; feel good about
+104|financing:U:A|financially viable||refinance|||financially independent; finance a purchase
+105||found|||||find oneself; find fault with; find a solution
+106||flood-prone|||||flood in; flood plain; flooded with
+107|flying:U:E; flyover/flyovers:C:K|flightless|||flightless||fly away; fly out; flight of stairs; on the fly
+108||focused||refocus|out of focus (phrase)||focus attention on; come into focus
+109||forgotten|||unforgotten||forget to; forget doing; forget about it
+110|reform/reforms:B:E; reformer/reformers:C:P; formalisation/formalization:U:E; deformation/deformations:B:E; informality:U:A|formed; formless; reformed|||formless||form an opinion; fill in a form; form a group
+111||unfortunate|||||fortunate enough; good fortune; misfortune of
+112||refreshed; refreshing|refreshingly|refresh|||fresh air; refresh one's memory; fresh produce
+113|befriending:U:E|friendless|||friendless; unfriendly||friendly with; friend of; friendship with

@@ -1,0 +1,64 @@
+# Additions to lexical review groups 213–275; same field order. Sense-dependent and specialised items require lexical QA.
+213||quick-witted|||||quick fix; as quick as a flash; quick thinking
+214||raised|||||raise money; raise a concern; raise standards; raise one's voice
+215||wide-ranging|||||in range; out of range; range of options
+216|rereading/rereadings:B:E; misreading/misreadings:B:A; unreadability:U:A|unreadable; well-read|||||read out; read into; read off; read back; read to; read for pleasure; a good read
+217||recent||||more/most recent|recent years; in recent times; until recently
+218||recognizable; recognisable|recognisably; recognizably||unrecognisably; unrecognizably||recognition of; recognise someone by; gain recognition
+219||highly recommended|||||recommend that; make a recommendation; recommendation for
+220||recruiting|||||recruit someone into; recruitment of; new recruit
+221||referable (formal)|||||refer back to; refer someone to; refer to as; reference to
+222||refused|||||refuse permission; refuse entry; outright refusal
+223|disregard:U:A|||disregard|||regard something with; highly regarded; without regard to
+224||relaxing; relaxed||||more/most relaxing|relax one's grip; relaxation technique; feel relaxed
+225||remarkable|unremarkably||||remark that; make a remark; worthy of remark
+226|repetitiveness:U:A|repeatable; repetitious|||||repeat oneself; repeat a process; repetition of
+227||required|||||require that; required for; minimum requirement
+228|||||||rise from; rise up; on the rise; rise and fall
+229||royalist (attributive noun)|||||royal palace; royal title; royal treatment
+230||unsaid|||unsaid||say goodbye; say no; that is to say; it goes without saying
+231||secured|||||secure against; secure a loan; security check; sense of security
+232|selfishness:U:A; selflessness:U:A; self-control:U:A; self-confidence:U:A; self-esteem:U:A|unselfish|unselfishly||unselfishness||self-interest; by oneself; self-respect; selfish motives
+233||served|||||serve a purpose; serve time; serve someone right; in service
+234|sightseer/sightseers:C:P|short-sighted; shortsighted; far-sighted; farsighted|||||catch sight of; lose sight of; sight unseen; on sight
+235||insignificant|||||significant impact; significance of; of significance
+236||silenced|||||fall silent; silence someone; silence is golden
+237||dissimilar|||||similar in; similar to each other; bear a similarity to
+238||simplistic||oversimplify|||simple solution; put simply; simplify matters
+239||insincere|||||sincerely hope; sincere thanks; with sincerity
+240||sleeping; sleep-deprived||oversleep/overslept/overslept|sleepless||go to sleep; sleep on it; sleep through; sleep like a log
+241|socialism:U:X; socialist/socialists:C:P; socialite/socialites:C:P|socialist|||||social media; social life; social interaction; social responsibility
+242|sole/soles:C:K (foot or shoe); sole/soles:C:K (fish, distinct sense)|||sole (fit a sole; separate sense)|||sole responsibility; sole survivor; sole of the foot
+243||unspeakable; outspoken|unspeakably||unspeakable||speak of; speak with; speak one's mind; speak volumes; generally speaking
+244||specialist (attributive noun)||||more/most special|special offer; specially designed; special needs; specialist knowledge
+245||specifiable|||||specify that; specify details; specific requirements
+246||spectacular|||||spectacular success; public spectacle
+247|||||||spectator stands; spectator event
+248|restart/restarts:C:E; head start/head starts:C:A||||||start over; start again; from the start; to start with
+249||estranged||estrange|||strange feeling; stranger to; strange as it may seem
+250||strengthened|||||build strength; strength training; strong argument; strong evidence; strong coffee
+251||supposed|||||supposing that; supposed to be; suppose for a moment
+252||unsurprising|||||take by surprise; surprise someone with; come as a surprise
+253|||||||surround oneself with; immediate surroundings
+254||surveyed|||||survey a sample; conduct a survey; survey results
+255||suspected; unsuspecting|||unsuspecting||suspect that; arouse suspicion; suspicious of
+256||swept|||||sweep through; sweep aside; sweep under the carpet
+257|takeover/takeovers:C:E; undertaking/undertakings:C:E|overtaken||retake/retook/retaken|||take in; take out; take on; take after; take apart; take away; take back; take care; take for granted
+258||taught|||||teach oneself; teach a lesson; teaching materials
+259|||||||their own; themselves; themself; singular and plural they
+260|thoughtlessness:U:A|thought-provoking|||||think up; think ahead; think twice; think outside the box
+261|transportation:U:E; transport/transportations:B:E (specialised plural)|transported|||||transport goods; mode of transport; transport network
+262||untrue; untruthful|||||true story; true of; to tell the truth; nothing but the truth
+263|distrust:U:A; mistrust:U:A|trusted; distrustful; mistrustful|distrustfully; mistrustfully||||trust someone with; place trust in; trust one's judgement
+264|||||||twenty-first; twentyfold; twenty years old
+265|||||||in two; two at a time; two sides of the same coin; twice as
+266|||||||university education; university entrance; university campus
+267||usual; unusual||||more/most usual|as per usual; the usual; usual routine
+268|misuse/misuses:B:E; reuse:U:E; usability:U:A; uselessness:U:A|reusable; unused; overused||overuse|unusable; unused||use up; put to use; be of use; use to do (negative/question); used to doing; make good use of
+269||vacated|||||vacant seat; vacant property; vacancy for
+270|voluntariness:U:A (formal)|involuntary|||||voluntary work; voluntary contribution; volunteer one's time
+271|walkway/walkways:C:K; walkout/walkouts:C:E|walkable|||||walk out; walk in; walk into; walk off; walk the dog; walk of life
+272|weightlessness:U:A; overweight:U:A (medical)|weightless; weighty|||||weigh in; weigh down; weigh a decision; weigh the pros and cons
+273|worthlessness:U:A|worthwhile||||more/most worthwhile|worth a try; worth every penny; worth one's while
+274|rewrite/rewrites:C:K/E; handwriting:U:A; typewriter/typewriters:C:K (compound)|handwritten; unwritten||underwrite/underwrote/underwritten|||write off; write out; write back; write to; write in; write a letter; writing on the wall
+275|||||||you all; your own; by yourself; yourselves; yourself

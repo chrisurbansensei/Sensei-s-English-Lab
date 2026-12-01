@@ -1,0 +1,247 @@
+{
+  "version": "1.1",
+  "status": "binding development requirement; implementation incomplete",
+  "scope": "Every existing Dojo base word and every official B1/B2 exam prompt, plus explicitly requested new lemmas; link prompts to reviewed canonical families without conflating synonyms or unrelated homographs.",
+  "coverageUnit": "family_id + lemma_id + sense_id + surface_form + grammatical_function + syntax_pattern + level",
+  "noun": {
+    "semanticTypes": [
+      "concrete",
+      "abstract",
+      "conceptual",
+      "person_or_living_being",
+      "collective",
+      "event",
+      "substance"
+    ],
+    "countability": [
+      "countable",
+      "uncountable",
+      "both_sense_dependent",
+      "plural_only",
+      "singular_only"
+    ],
+    "number": [
+      "singular",
+      "plural"
+    ],
+    "polarity": [
+      "affirmative_lexical",
+      "negative_lexical"
+    ],
+    "note": "Semantic tags may overlap. Only attested natural forms; mark countability by sense, never fabricate plurals."
+  },
+  "adjective": {
+    "types": [
+      "attributive",
+      "predicative",
+      "participial_ing",
+      "participial_ed",
+      "relational"
+    ],
+    "degree": [
+      "positive",
+      "comparative",
+      "superlative"
+    ],
+    "polarity": [
+      "positive",
+      "negative"
+    ],
+    "note": "Degree only for gradable senses; include irregular and periphrastic forms."
+  },
+  "adverb": {
+    "types": [
+      "manner",
+      "degree",
+      "frequency",
+      "time",
+      "place",
+      "sentence",
+      "other"
+    ],
+    "degree": [
+      "positive",
+      "comparative",
+      "superlative"
+    ],
+    "polarity": [
+      "positive",
+      "negative"
+    ],
+    "note": "Only attested senses and combinations."
+  },
+  "verb": {
+    "principalParts": [
+      "base",
+      "to_infinitive",
+      "third_person_singular",
+      "past_simple",
+      "past_participle",
+      "present_participle"
+    ],
+    "tenseAspect": [
+      "present_simple",
+      "present_progressive",
+      "present_perfect",
+      "present_perfect_progressive",
+      "past_simple",
+      "past_progressive",
+      "past_perfect",
+      "past_perfect_progressive",
+      "future_simple",
+      "future_progressive",
+      "future_perfect",
+      "future_perfect_progressive"
+    ],
+    "voice": [
+      "active",
+      "passive"
+    ],
+    "sentenceType": [
+      "affirmative",
+      "negative",
+      "question",
+      "negative_question"
+    ],
+    "personNumber": [
+      "first_singular",
+      "second_singular",
+      "third_singular",
+      "first_plural",
+      "second_plural",
+      "third_plural"
+    ],
+    "constraints": [
+      "Check transitivity and sense for passive.",
+      "Exclude the four exceptionally uncommon passive tense/aspect combinations entirely from student training and coverage requirements.",
+      "Do not force progressive on stative senses.",
+      "Auxiliary agreement, irregular verbs and contractions must be handled correctly.",
+      "Distinguish negative lexical derivation from syntactic negation."
+    ],
+    "passiveProductionTenseAspect": [
+      "present_simple",
+      "present_progressive",
+      "present_perfect",
+      "past_simple",
+      "past_progressive",
+      "past_perfect",
+      "future_simple",
+      "future_perfect"
+    ],
+    "excludedPassiveTenseAspect": [
+      "present_perfect_progressive",
+      "past_perfect_progressive",
+      "future_progressive",
+      "future_perfect_progressive"
+    ],
+    "exclusionRule": "Explicitly excluded from Complete, passive practice, question generation, study displays and required coverage denominator; retain exclusion metadata only. Intransitive or unsuitable senses also excluded; all 12 active tense/aspect combinations remain eligible subject to natural usage."
+  },
+  "nonfinite": [
+    "bare_infinitive",
+    "to_infinitive",
+    "progressive_infinitive",
+    "perfect_infinitive",
+    "passive_infinitive",
+    "perfect_passive_infinitive",
+    "gerund_subject",
+    "gerund_object",
+    "gerund_after_preposition",
+    "passive_gerund",
+    "perfect_gerund",
+    "perfect_passive_gerund",
+    "present_participle_progressive",
+    "present_participle_clause",
+    "past_participle_perfect",
+    "past_participle_passive",
+    "past_participle_clause",
+    "present_participle_modifier",
+    "past_participle_modifier",
+    "perfect_participle_clause",
+    "perfect_passive_participle_clause",
+    "passive_being_participle_clause"
+  ],
+  "expressions": [
+    "phrasal_verb",
+    "prepositional_verb",
+    "phrasal_prepositional_verb",
+    "verb_complement_pattern",
+    "noun_collocation",
+    "verb_collocation",
+    "adjective_collocation",
+    "adverb_collocation",
+    "idiom",
+    "fixed_expression"
+  ],
+  "additional": [
+    "pronunciation and stress",
+    "UK/US spelling and inflection variants",
+    "register",
+    "sense-specific definitions",
+    "inflection, derivation and lexical relations kept separate",
+    "separability, object placement and particle/preposition labels",
+    "modal constructions and conditional patterns where applicable"
+  ],
+  "exercise": {
+    "context": "Exactly three coherent original sentences. Sentence 2 contains one target gap; sentence 1 establishes meaning; sentence 3 continues it. Distinguish identical spellings by grammatical function, not only surface form.",
+    "modes": [
+      "single_word_formation",
+      "multiword_grammar",
+      "phrases_collocations_idioms"
+    ],
+    "constraints": [
+      "Single-word exam mode unchanged.",
+      "Full phrases and auxiliaries require a separate multiword answer mode with explicit answer boundary.",
+      "Do not treat unrelated meanings as interchangeable answers.",
+      "Include grammatical clues, sense definition, explanation, accepted variants and reviewed distractors."
+    ]
+  },
+  "states": [
+    "unreviewed",
+    "missing",
+    "draft",
+    "verified",
+    "not_applicable",
+    "rare_recognition_only"
+  ],
+  "releaseGate": {
+    "examExactPairs": "100% of manifest, including officially accepted variants",
+    "familyScope": "All standard attested contemporary forms in the defined pedagogical scope reviewed per sense; not an unlimited dictionary or all imaginable collocations.",
+    "coverage": "Every applicable target has a reviewed record and context; every N/A or rare exclusion has a reason. No release may claim complete family coverage while required targets are missing or unreviewed.",
+    "tests": [
+      "exact exam coverage",
+      "unique target IDs",
+      "sense-level grammatical validity",
+      "correct prompt/answer boundaries",
+      "negative meaning",
+      "number/countability",
+      "tense/voice and auxiliary agreement",
+      "three-sentence context",
+      "variant and distractor checks",
+      "study and training availability",
+      "mobile and desktop regression"
+    ]
+  },
+  "studentCategories": [
+    "Complete",
+    "Nouns",
+    "Adjectives",
+    "Comparison",
+    "Adverbs",
+    "Negative forms",
+    "Irregular verbs",
+    "All tenses – active voice",
+    "All tenses – passive voice",
+    "Gerunds",
+    "Participles and participle clauses",
+    "Infinitive constructions",
+    "Phrasal verbs",
+    "Collocations",
+    "Idioms and fixed expressions",
+    "Matura Word Formation B1/B2"
+  ],
+  "studentCategoryRules": {
+    "Complete": "All eligible targets in the selected pool; preserve existing round sizes and filters. Detailed noun classifications are internal metadata, not extra menu choices.",
+    "Comparison": "Comparatives and superlatives, including more/most and irregular forms.",
+    "IrregularVerbs": "Irregular principal parts, including irregular variants; do not confuse homographs."
+  }
+}

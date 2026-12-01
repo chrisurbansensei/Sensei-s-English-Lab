@@ -1,0 +1,100 @@
+# Additions to lexical review groups 114–212; same field order. Sense-dependent and specialised items require lexical QA.
+114|gainer/gainers:C:P; gainfulness:U:A (uncommon)|gainful; gained|gainfully||||gain insight into; gain ground; gain weight
+115||ungenerous|ungenerously||ungenerously||generous offer; generous amount
+116|gentleman/gentlemen:C:P (compound); gentlewoman/gentlewomen:C:P (compound)||||||gentle with; gentle touch
+117|giving:U:E; giveaway/giveaways:C:K|gifted (linked branch)||gift (linked branch)|||give back; give out; give off; give in to; give someone a hand; give way to
+118||glorified|||||glorified version; in all its glory
+119|well-being:U:A (compound); well-wisher/well-wishers:C:P (compound)|well (health); better; best|well; better; best|better|||do one's best; as good as; good for; good with; feel good; get better
+120|undergraduate/undergraduates:C:P; postgraduate/postgraduates:C:P|undergraduate|||||university graduate; graduate in; graduate with
+121|regrowth:U:E; overgrowth:U:E|overgrown||regrow/regrew/regrown; outgrow/outgrew/outgrown; overgrow/overgrew/overgrown|overgrown||grow apart; grow out of; grow to like; growth rate
+122|handling:U:E; handover/handovers:C:E; handout/handouts:C:K|handmade; handheld; firsthand|firsthand||hands-free||hand out; hand down; hand back; get out of hand; on hand; at hand
+123|hanger-on/hangers-on:C:P; hangover/hangovers:C:A|hung|||||hang around; hang together; hang in there; hang on to
+124|harmlessness:U:A||||||cause harm; do more harm than good; come to no harm
+125|||||||hazard warning; safety hazard; hazardous to health
+126|helping/helpings:C:K; helplessness:U:A|unhelpful|||||help oneself to; help someone with; with the help of
+127|hideout/hideouts:C:K; hiding place/hiding places:C:K|hidden|||||hide from; hide something from; hide and seek
+128|highlight/highlights:C:A; highness:U:A|high-ranking; heightened||highlight|||high time; high quality; at its height; highly regarded
+129|historiographer/historiographers:C:P|ahistorical; prehistorical|||||historical record; historically significant; history of; ancient history
+130||dishonest|||||honesty about; honest opinion; in all honesty
+131|hopelessness:U:A|hopeless|||||in the hope of; hope that; hope against hope
+132|overheating:U:E|heated; unheated|||||hot under the collar; in the heat of; heat wave
+133|idealisation/idealisations:B:E; idealization/idealizations:B:E|idealistic||||more/most idealistic|ideal world; ideal candidate; idealise the past
+134||identified; unidentified||misidentify|||identity crisis; identify as; identify a problem
+135||imagined; unimaginative|unimaginably; unimaginatively||unimaginably||imagine that; beyond imagination
+136||unimpressed; unimpressive|unimpressively||||first impression; impress someone with; impression of
+137||inclusivist (specialised; omit)|||||include someone in; inclusive language; social inclusion
+138|industriousness:U:A; deindustrialisation/deindustrialization:U:E|deindustrialised; deindustrialized|||||heavy industry; industrial production; industrious worker
+139||influencing|||||influence over; influence someone's decision
+140|initiator/initiators:C:P|initiated||reinitiate|||initial stage; initial assessment; initiate a process
+141||disinterested; uninterested; uninteresting|uninterestingly||disinterest; lack of interest||be interested in; in the interests of; public interest
+142|reinvestment/reinvestments:B:A|reinvested|||||investment in; invest time in; invest money in
+143|judiciary:U:X (linked branch)|judicious (linked branch)|judiciously (linked branch)||judgemental; judgmental||judging by; make a judgement; good judgement
+144||unjust; unjustified|unjustly; unjustifiably||unjustifiably||do justice to; just as; just about; justification for
+145|keepsake/keepsakes:C:K (compound)||||||keep in touch; keep down; keep back; keep track of; keep a promise
+146||king-sized|||||king-size bed; king of the hill
+147||unknown; unknowing|unknowingly||||know better; know for sure; know by heart; knowledge of
+148|labelling/labeling:U:E|unlabelled; unlabeled||relabel|unlabelled; unlabeled||label something as; label correctly
+149|enlargement/enlargements:B:E/K|enlarged|||||large amount; at large; enlarge an image
+150|layout/layouts:C:K; layperson/laypeople:C:P (distinct lay adjective)|laid-out; lay (non-professional)|||||lay emphasis on; lay off; lay aside; lay claim to
+151||misleading; misled|misleadingly|mislead/misled/misled|||lead up to; lead on; lead the way; lead a team; lead a life
+152||lying; lain|||||lie ahead; lie behind; lie awake; lie to someone; lying about
+153|likeability:U:A; likability:U:A|like-minded; unlike|||||look like; like to; like doing; likely to; nothing like; as likely as
+154|liveliness:U:A; liveness:U:A (technical); living/livings:B:A (livelihood sense)|lived-in; livelier|||||live up to expectations; live life to the fullest; live and let live; living conditions; come alive
+155||localised; localized||localise; localize|||local to; locate a place; location of
+156||lonesome||||lonelier/loneliest|leave someone alone; alone with; feel all alone
+157||loss-making|||||lose sight of; lose track of; lose one's way; lose one's temper
+158|make-up:U:K; makeup:U:K; makeover/makeovers:C:E|makeshift; homemade|||||make up for; make for; make off with; make sense; make a living; make ends meet
+159|manageability:U:A|managed|||||manage without; manage on; time management; manage a crisis
+160||well-meaning; unmeaning (rare; omit)|meaningfully||||mean by; by no means; by all means; mean well; in the meantime (linked expression)
+161|meet-up/meet-ups:C:E||||||meet a deadline; meet up with; meeting with
+162||mental; mentally ill|||||mental state; mental illness; mentally prepared
+163||unmistakable; unmistakeable|unmistakeably||||mistaken for; make the mistake of; mistaken belief
+164||mixed-up|||||mix and match; mixed feelings; mix in; mix together
+165|immobility:U:A|mobilised; mobilized||immobilise; immobilize|immobilised; immobilized||upward mobility; mobilise resources; mobile device
+166|naming:U:E|named; unnamed|||||name names; name someone after; name a price; in the name of
+167||nearby|||||nowhere near; near and dear; draw near; near the end
+168|||||||out of necessity; if necessary; absolutely necessary
+169||unnecessary (linked necessity family)||||needier/neediest|need someone to; need for; in need
+170|renegotiation/renegotiations:B:E||||||negotiations with; negotiate a deal; under negotiation
+171|newcomer/newcomers:C:P; news:U:A (linked sense)|newfound|||||new to; what's new; new beginning; renew interest
+172|||||||nine out of ten; on cloud nine; ninth of
+173||noisy|||||noise level; noise pollution; make a noise
+174||noticeable|||||notice that; notice of; without notice; give notice
+175|numeral/numerals:C:K; numbering:U:E|numberless||enumerate|unnumbered||number of people; number one; in large numbers
+176||observed; observant|||||observe that; observe closely; observation of; observe a holiday
+177||obsessive|||||obsessed by; obsess over; obsessive behaviour
+178||occasional|||||special occasion; rise to the occasion; on the odd occasion
+179||open-ended; open-minded|||||open out; open up to; in the open; open one's mind; open for business
+180||oppositional|||||oppose a proposal; opposition to; opposite of; directly opposed
+181|disorder/disorders:B:A|disordered|||||in order; order from; order someone to; alphabetical order
+182|reorganisation/reorganisation:B:E; reorganization/reorganizations:B:E|unorganised; unorganized|||||organisational skills; organise for; organising committee
+183|originator/originators:C:P|originating; unoriginal|||||original idea; original version; origin of
+184||parentless (uncommon); single-parent|||||parenting skills; parental responsibility; parent company
+185||participating|||||participation in; actively participate; participatory learning
+186||passionless|||||have a passion for; passionate interest
+187||impatient|||||patience with; have patience; impatient to; patient care
+188|repayment/repayments:B:A; payee/payees:C:P; payday/paydays:C:A; payroll/payrolls:C:A|prepaid; paid-up||prepay/prepaid/prepaid|non-payment||pay back; pay out; pay up; pay a visit; pay a fine
+189||peace-loving|||||make peace; keep the peace; peace treaty
+190|perceptiveness:U:A|perceptual|||||perceived as; perception that; public perception
+191||high-performing; underperforming|||||performance of; perform well; perform on stage; live performance
+192|personification/personifications:B:A/E; personnel:plural:P|personalised; personalized; interpersonal||personify|depersonalise; depersonalize||personal life; personality trait; personal responsibility
+193||pre-planned||replan|unplanned||plan for; plan out; draw up a plan; according to plan
+194||impolite|||||polite society; out of politeness; politely decline
+195||polluted|||||water pollution; pollution levels; pollution control
+196||impoverished||impoverish|||poor quality; the poor; poverty line
+197||impossible|||||possible to; possible outcome; if possible; as far as possible
+198||empowered; underpowered||overpower|disempower||power supply; power up; power down; power through; in one's power
+199||practicable; impracticable|impractically||||practical experience; in practice; out of practice; practice makes perfect
+200||unpredictable|unpredictably||||prediction of; predict that; accurate prediction
+201||predominating|||||predominant feature; predominant in
+202||preferential|preferentially||||prefer doing; preference for; in preference to
+203|presentability:U:A (uncommon); misrepresentation/misrepresentations:B:E|misrepresented; presented|||||present someone with; present a case; present oneself; present-day; present at
+204||pressing; depressurised; depressurized||depressurise; depressurize|||press ahead; press for; press charges; press a button; pressure someone into
+205|primacy:U:A||||||primary source; of primary importance; primary objective
+206||primed|||||prime someone for; prime of life; prime minister
+207|prioritisation/prioritization:U:E|||deprioritise; deprioritize|||priority over; top priority; priority list
+208|reproduction/reproductions:B:E; reproducibility:U:A|reproductive; reproducible|reproducibly||unreproducible||produce evidence; produce a product; production line; productive work
+209|professionalisation/professionalization:U:E|professionalised; professionalized||professionalise; professionalize|||profess to; professional qualifications; professional standards
+210||promoted|||||promote to; promote a product; promote health; promotion to
+211||protectable|||||protect against; protection from; protect the environment
+212||provisional (linked branch)|provisionally||||provided that; provision for; make provision for; provider of

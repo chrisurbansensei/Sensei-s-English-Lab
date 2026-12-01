@@ -1,0 +1,100 @@
+# Individual lexical review, first pass. Draft; fields as in lexical-review-a-f.txt. Blank = not certified N/A.
+gain|gain/gains:B:A|||gain|||gain access to; gain experience
+generous|generosity:U:A|generous|generously||ungenerous|more/most generous|generous with; act of generosity
+gentle,gently|gentleness:U:A|gentle|gently||ungentle|gentler/gentlest|gentle reminder; gentle breeze
+give|giver/givers:C:P; gift/gifts:C:K (related)|given; giving||give/gave/given|||give up; give in; give away; give rise to
+glorify,glory|glory/glories:B:A; glorification:U:E|glorious|gloriously|glorify|inglorious||glory in; glorify violence
+good,best|goodness:U:A; good/goods:B:K/A (separate senses)|good|well|||better/best|good at; do good; for good
+graduation|graduation/graduations:B:E; graduate/graduates:C:P|graduate; postgraduate||graduate|||graduate from; graduation ceremony
+grow|growth/growths:B:E; grower/growers:C:P|grown; growing||grow/grew/grown|||grow up; grow into; economic growth
+hand|hand/hands:C:K; handful/handfuls:C:K; handler/handlers:C:P|handy|handily|hand; handle|||hand over; hand in; on the other hand
+hang|hanging/hangings:B:E/K; hanger/hangers:C:K|hanging||hang/hung/hung; hang/hanged/hanged (execution sense)|||hang on; hang out; hang up
+harm|harm:U:A; harmfulness:U:A|harmful; harmless|harmfully; harmlessly|harm|harmless|more/most harmful|do harm; harmful to
+hazard,hazards|hazard/hazards:C:A|hazardous|hazardously|hazard|||health hazard; hazard a guess
+help|help:U:A; helper/helpers:C:P; helpfulness:U:A|helpful; helpless|helpfully; helplessly|help|unhelpful; helpless; helplessness|more/most helpful|help out; help with; can't help doing
+hide|hide/hides:C:K (skin); hiding:U:E|hidden||hide/hid/hidden|||hide away; in hiding
+high|height/heights:B:A; high/highs:C:A|high|high; highly|heighten||higher/highest|highly likely; high standards
+historian,history|history/histories:B:X; historian/historians:C:P; prehistory:U:X; historicity:U:A; historiography:U:X|historic; historical; prehistoric; historiographical|historically||ahistorical||make history; go down in history; historical evidence
+honest|honesty:U:A; dishonesty:U:A|honest|honestly||dishonest; dishonestly; dishonesty|more/most honest|honest with; to be honest
+hope,hoped|hope/hopes:B:A; hopefulness:U:A|hopeful; hopeless|hopefully; hopelessly|hope|hopeless; hopelessness|more/most hopeful|hope for; hope to; give up hope
+hot|heat:U:A; hotness:U:A|hot|hotly|heat; overheat||hotter/hottest|heat up; hot topic
+ideal|ideal/ideals:C:A; idealism:U:X; idealist/idealists:C:P; idealisation/idealization:U:E|ideal; idealistic; idealised; idealized|ideally; idealistically|idealise; idealize|||ideal for; ideal conditions
+identity|identity/identities:B:A; identification:U:E; identifier/identifiers:C:K|identical; identifiable|identically|identify|unidentifiable; unidentified; misidentify||identify with; proof of identity
+imagine,imagined|imagination/imaginations:B:A|imaginative; imaginable; imaginary|imaginatively|imagine|unimaginable; unimaginative|more/most imaginative|imagine doing; use your imagination
+impress,impressed|impression/impressions:C:A; impressiveness:U:A|impressive; impressed; impressionable|impressively|impress|unimpressive; unimpressed|more/most impressive|make an impression; impressed by
+include|inclusion/inclusions:B:E|inclusive; included|inclusively|include|||include in; inclusive of
+industrial,industry|industry/industries:B:X; industrialisation/industrialization:U:E; industrialist/industrialists:C:P|industrial; industrious; industrialised; industrialized|industrially; industriously|industrialise; industrialize|deindustrialise; deindustrialize||industrial revolution; manufacturing industry
+influence|influence/influences:B:A; influencer/influencers:C:P|influential; influenced||influence||more/most influential|influence on; under the influence
+initial|initial/initials:C:K; initiation:U:E; initiative/initiatives:B:A|initial|initially|initial; initiate|||take the initiative; initial reaction
+interest,interests|interest/interests:B:A|interesting; interested|interestingly|interest|uninterested; uninteresting; disinterested (impartial)|more/most interesting|interested in; take an interest in; interest rate
+invest|investment/investments:B:A; investor/investors:C:P|invested||invest; reinvest|||invest in; return on investment
+judge|judge/judges:C:P; judgement/judgements:B:A; judgment/judgments:B:A|judgemental; judgmental; judicial (related)|judgementally; judgmentally|judge; misjudge|misjudgement; misjudgment||judge by; pass judgement
+just|justice:U:X; justification/justifications:B:A; injustice/injustices:B:A|just; justified; justifiable|just; justly; justifiably|justify|unjust; unjustly; unjustified; unjustifiable||just in time; justify doing; social justice
+keep|keeper/keepers:C:P; keeping:U:A|kept||keep/kept/kept|||keep up with; keep on; keep away
+king|king/kings:C:P; kingdom/kingdoms:C:K; kingship:U:X|kingly|kingly (rare; omit as adverb)||||kingdom of; king of
+knew,know|knowledge:U:A; know-how:U:A|known; knowledgeable; knowing|knowledgeably; knowingly|know/knew/known|unknown; unknowingly||know about; know how; get to know
+label,labels|label/labels:C:K|labelled; labeled||label|||label as; product label
+large||large|largely|enlarge||larger/largest|by and large; on a large scale
+laid,lay||||lay/laid/laid|||lay out; lay down; lay the table; distinguish lie
+lead,leads|lead/leads:B:A/K (separate metal sense); leader/leaders:C:P; leadership:U:A|leading; lead||lead/led/led|mislead; misleading; misled||lead to; take the lead; lead by example
+lie|lie/lies:C:A; liar/liars:C:P|lying||lie/lay/lain (recline); lie/lied/lied (tell untruth)|||lie down; lie in; tell a lie
+like,liked,likely|liking:U:A; dislike/dislikes:B:A; likelihood:U:A|likely; likeable; likable; alike|likely (esp. US)|like; dislike|unlikely; unlike; unlikeable; unlikable|likelier/likeliest; more/most likely|feel like; take a liking to; would like
+live|life/lives:B:X; living:U:A; livelihood/livelihoods:C:A; liveliness:U:A; lifetime/lifetimes:C:A|alive; live; living; lively; livable; liveable; lifelong; lifeless|live (real time)|live; outlive; relive|lifeless; unlivable; unliveable|livelier/liveliest|live up to; live on; live off; live through; live with; live for; live down; make a living; live and learn
+location|location/locations:C:K; relocation/relocations:B:E; locality/localities:C:K; local/locals:C:P|local; located|locally|locate; relocate|||locate in; local community
+lone|loneliness:U:A; loner/loners:C:P|lone; lonely; alone|alone|||lonelier/loneliest|feel lonely; all alone
+lose,loss|loss/losses:B:A; loser/losers:C:P|lost; losing||lose/lost/lost|||lose out on; lose weight; at a loss
+make|maker/makers:C:P; making:U:E; make/makes:C:K (brand)|made||make/made/made; remake/remade/remade|||make up; make out; make do; make a decision
+manage|management:U:A; manager/managers:C:P|manageable; managerial||manage; mismanage|unmanageable; mismanagement||manage to; manage a team
+mean|meaning/meanings:B:A; meanness:U:A; means:singular-or-plural:A|meaningful; meaningless; mean; meant|meaningfully; meaninglessly|mean/meant/meant|meaningless|meaner/meanest (unkind sense)|mean to; mean doing; by means of
+meet|meeting/meetings:C:E|||meet/met/met|||meet up; meet with; meet expectations
+mental|mentality/mentalities:C:A|mental|mentally||||mental health; mental attitude
+mistake|mistake/mistakes:C:A|mistaken; unmistakable|mistakenly; unmistakably|mistake/mistook/mistaken|||mistake for; make a mistake; by mistake
+mix|mix/mixes:C:K; mixture/mixtures:B:K; mixer/mixers:C:K|mixed||mix|unmixed||mix up; mix with; a mixture of
+mobile|mobility:U:A; mobilisation/mobilization:U:E; mobile/mobiles:C:K|mobile| |mobilise; mobilize|immobile; immobility||social mobility; mobile phone
+name,named|name/names:C:A|named; nameless|namely|name; rename|unnamed; nameless||name after; by name; to name a few
+near,nearby||near; nearby|near; nearby; nearly|near||nearer/nearest|near to; near future; nearly finished
+necessary,necessity|necessity/necessities:B:A|necessary|necessarily|necessitate|unnecessary; unnecessarily||necessary for; of necessity
+need|need/needs:B:A; neediness:U:A|needed; needy; needless|needlessly|need|needless; unneeded||in need of; needless to say; need to
+negotiable,negotiate|negotiation/negotiations:B:E; negotiator/negotiators:C:P|negotiable; negotiated||negotiate; renegotiate|non-negotiable||negotiate with; negotiate over
+new|newness:U:A; renewal/renewals:B:E|new; renewed; renewable|newly|renew|non-renewable|newer/newest|brand new; renew a contract
+nine,ninth|nine/nines:C:A; ninth/ninths:C:A|nine; ninth|ninthly (rare; omit routine)||||nine times; ninth place
+noise,noisy|noise/noises:B:A; noisiness:U:A|noisy; noiseless|noisily; noiselessly||noiseless|noisier/noisiest|make noise; background noise
+notice|notice/notices:B:K/A|noticeable; noticed|noticeably|notice|unnoticed; unnoticeable||take notice of; at short notice
+number,numbers|number/numbers:C:A; numbering:U:E|numerical; numerous; numbered|numerically|number|innumerable||a number of; the number of; number among
+observe|observation/observations:B:E; observer/observers:C:P; observance/observances:B:E|observable; observant|observably|observe|unobserved||make an observation; observe a rule
+obsess|obsession/obsessions:B:A|obsessive; obsessed|obsessively|obsess|||obsessed with; obsession with
+occasion|occasion/occasions:C:E|occasional|occasionally|occasion (cause, formal)|||on occasion; on the occasion of
+open,opens|opening/openings:B:E/K; openness:U:A; opener/openers:C:K|open; opened|openly|open; reopen|unopened|more/most open|open up; open to; open a door
+oppose,opposed|opposition:U:A; opponent/opponents:C:P|opposed; opposing; opposite|oppositely (uncommon)|oppose|||as opposed to; opposed to
+order|order/orders:B:A; orderliness:U:A|orderly; ordered||order; reorder|disorder; disorderly||in order to; out of order; place an order
+organise|organisation/organisations:B:K/A; organization/organizations:B:K/A; organiser/organisers:C:P; organizer/organizers:C:P|organised; organized; organisational; organizational|organisationally; organizationally|organise; organize; reorganise; reorganize|disorganised; disorganized; disorganisation; disorganization||organise an event; well organised
+origin|origin/origins:B:A; original/originals:C:K; originality:U:A|original|originally|originate|unoriginal||originate from; country of origin
+parent|parent/parents:C:P; parenthood:U:X; parenting:U:E|parental||parent|||parental consent; single parent
+participant,participate|participant/participants:C:P; participation:U:E|participatory||participate|non-participation||participate in; active participation
+passion|passion/passions:B:A|passionate; dispassionate|passionately; dispassionately||dispassionate|more/most passionate|passionate about; passion for
+patience,patient|patience:U:A; patient/patients:C:P (medical sense); impatience:U:A|patient; impatient|patiently; impatiently||impatient; impatience|more/most patient|patient with; lose patience
+pay|pay:U:A; payment/payments:B:A; payer/payers:C:P|paid; payable||pay/paid/paid; repay/repaid/repaid|unpaid; underpaid; overpaid||pay off; pay for; pay attention to
+peace,peaceful|peace:U:X; peacemaker/peacemakers:C:P; peacefulness:U:A|peaceful; peaceable|peacefully||unpeaceful (uncommon; omit routine)|more/most peaceful|at peace; peace of mind
+perceive|perception/perceptions:B:A|perceptive; perceptible; perceived|perceptively; perceptibly|perceive|imperceptible; imperceptibly||perceive as; perception of
+perform|performance/performances:B:E; performer/performers:C:P|performing||perform|underperform||perform a task; live performance
+person|person/people/persons:C:P; personality/personalities:B:A|personal; personable|personally|personalise; personalize|impersonal; impersonally||in person; personal opinion
+plan|plan/plans:C:A; planner/planners:C:P; planning:U:E|planned||plan|unplanned||plan ahead; plan to
+polite,politer|politeness:U:A; impoliteness:U:A|polite; impolite|politely; impolitely||impolite; impoliteness|politer/politest; more/most polite|polite to; polite request
+pollute|pollution:U:A; pollutant/pollutants:C:K; polluter/polluters:C:P|polluted; polluting||pollute|unpolluted||air pollution; pollute the environment
+poor|poverty:U:X; poorness:U:A|poor|poorly|||poorer/poorest|poor at; in poverty
+possible|possibility/possibilities:B:A; impossibility/impossibilities:B:A|possible; impossible|possibly; impossibly||impossible; impossibility||as soon as possible; make possible
+power|power/powers:B:A; empowerment:U:A; powerlessness:U:A|powerful; powerless; powered|powerfully|power; empower|powerless|more/most powerful|in power; power of; empower someone to
+practice|practice/practices:B:E; practitioner/practitioners:C:P; practicality/practicalities:B:A|practical; practised; practiced|practically|practise (UK); practice (US)|impractical; impracticable|more/most practical|put into practice; practise doing
+predict|prediction/predictions:C:A; predictability:U:A|predictable; predictive|predictably|predict|unpredictable; unpredictability||predict the outcome; make a prediction
+predominant,predominantly|predominance:U:A|predominant|predominantly|predominate|||predominate in; predominantly male
+prefer|preference/preferences:B:A|preferable; preferred|preferably|prefer|||prefer to; prefer A to B; would prefer
+present,presented|present/presents:C:K; presence:U:A; presentation/presentations:C:E; presenter/presenters:C:P; representation/representations:B:A; representative/representatives:C:P|present; presentable; representative|presently|present; represent|unpresentable; misrepresent; misrepresentation||at present; present with; represent a group
+press,pressed|press/presses:B:K; pressure/pressures:B:A|pressed; pressing; pressurised; pressurized||press; pressure; pressurise; pressurize|||press on; under pressure; press conference
+primary||primary|primarily||||primary school; primary purpose
+prime|prime:U:A; prime/primes:C:A (number sense)|prime||prime|||in one's prime; prime example
+priorities,priority|priority/priorities:C:A|||prioritise; prioritize|||give priority to; set priorities
+produce|produce:U:K (food); product/products:C:K; production/productions:B:E; producer/producers:C:P; productivity:U:A|productive; produced|productively|produce; reproduce|unproductive; unproductively|more/most productive|produce results; mass production
+profession|profession/professions:C:X; professional/professionals:C:P; professionalism:U:A|professional|professionally|profess|unprofessional; unprofessionally||professional development; professional conduct
+promote|promotion/promotions:B:E; promoter/promoters:C:P|promotional||promote|||promote awareness; get a promotion
+protect,protects|protection:U:A; protector/protectors:C:P/K|protective; protected|protectively|protect|unprotected||protect from; protect against
+provide,provided|provision/provisions:B:A/K; provider/providers:C:P|provided||provide|||provide with; provide for

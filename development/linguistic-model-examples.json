@@ -1,0 +1,809 @@
+{
+  "status": "draft samples only; no claim of complete family membership; not yet loaded into game",
+  "families": [
+    {
+      "familyId": "wf-fam-history",
+      "base": "history",
+      "status": "draft illustrative lexical inventory; teacher review required",
+      "nouns": [
+        {
+          "form": "history",
+          "plural": "histories",
+          "types": [
+            "abstract",
+            "conceptual"
+          ],
+          "countability": "both_sense_dependent",
+          "meaning": "the study or record of the past; a particular account or past"
+        },
+        {
+          "form": "historian",
+          "plural": "historians",
+          "types": [
+            "person_or_living_being"
+          ],
+          "countability": "countable",
+          "meaning": "a person who studies or writes about history"
+        },
+        {
+          "form": "prehistory",
+          "plural": null,
+          "types": [
+            "conceptual"
+          ],
+          "countability": "uncountable",
+          "meaning": "the period before written records"
+        },
+        {
+          "form": "historicity",
+          "plural": null,
+          "types": [
+            "abstract"
+          ],
+          "countability": "uncountable",
+          "meaning": "historical authenticity"
+        },
+        {
+          "form": "historiography",
+          "plural": null,
+          "types": [
+            "abstract",
+            "conceptual"
+          ],
+          "countability": "uncountable",
+          "meaning": "the writing or study of historical accounts"
+        },
+        {
+          "form": "historiographer",
+          "plural": "historiographers",
+          "types": [
+            "person_or_living_being"
+          ],
+          "countability": "countable",
+          "meaning": "a writer of history or historiography"
+        }
+      ],
+      "lexicalForms": [
+        {
+          "form": "historic",
+          "pos": "adjective",
+          "meaning": "important in history"
+        },
+        {
+          "form": "historical",
+          "pos": "adjective",
+          "meaning": "connected with the past or the study of history"
+        },
+        {
+          "form": "historically",
+          "pos": "adverb",
+          "meaning": "from a historical perspective"
+        },
+        {
+          "form": "ahistorical",
+          "pos": "adjective",
+          "meaning": "without adequate regard for historical context"
+        },
+        {
+          "form": "prehistoric",
+          "pos": "adjective",
+          "meaning": "relating to prehistory"
+        },
+        {
+          "form": "historiographical",
+          "pos": "adjective",
+          "meaning": "relating to historiography"
+        }
+      ],
+      "verbs": [],
+      "expressions": [
+        {
+          "expression": "make history",
+          "type": "verb_collocation",
+          "meaning": "do something historically significant",
+          "example": "The team made history.",
+          "pattern": "make + history"
+        },
+        {
+          "expression": "go down in history",
+          "type": "fixed_expression",
+          "meaning": "be remembered in history",
+          "example": "The discovery went down in history.",
+          "pattern": "go down + in history"
+        },
+        {
+          "expression": "a historic event",
+          "type": "adjective_collocation",
+          "meaning": "an event of historical importance",
+          "example": "The agreement was a historic event.",
+          "pattern": "historic + noun"
+        },
+        {
+          "expression": "historical evidence",
+          "type": "adjective_collocation",
+          "meaning": "evidence about the past",
+          "example": "They examined historical evidence.",
+          "pattern": "historical + noun"
+        }
+      ],
+      "notes": [
+        "No common direct everyday verb derived from HISTORY; historical verbs such as document are separate lexical families.",
+        "Historic and historical are not interchangeable in every context."
+      ]
+    },
+    {
+      "familyId": "wf-fam-slave",
+      "base": "slave",
+      "status": "draft illustrative lexical inventory; teacher review required",
+      "nouns": [
+        {
+          "form": "slave",
+          "plural": "slaves",
+          "types": [
+            "person_or_living_being"
+          ],
+          "countability": "countable",
+          "meaning": "a person held in slavery; historical terminology"
+        },
+        {
+          "form": "slavery",
+          "plural": null,
+          "types": [
+            "abstract",
+            "conceptual"
+          ],
+          "countability": "uncountable",
+          "meaning": "the institution or condition of being enslaved"
+        },
+        {
+          "form": "enslavement",
+          "plural": null,
+          "types": [
+            "abstract",
+            "event"
+          ],
+          "countability": "usually_uncountable",
+          "meaning": "the act or condition of being enslaved"
+        },
+        {
+          "form": "enslaver",
+          "plural": "enslavers",
+          "types": [
+            "person_or_living_being"
+          ],
+          "countability": "countable",
+          "meaning": "a person who enslaves others"
+        }
+      ],
+      "lexicalForms": [
+        {
+          "form": "enslaved",
+          "pos": "adjective",
+          "meaning": "held in slavery"
+        },
+        {
+          "form": "slaveholding",
+          "pos": "adjective",
+          "meaning": "owning enslaved people"
+        },
+        {
+          "form": "slaveholder",
+          "pos": "noun",
+          "meaning": "a person who holds others in slavery",
+          "plural": "slaveholders",
+          "countability": "countable",
+          "semanticTypes": [
+            "person_or_living_being"
+          ],
+          "relation": "compound"
+        }
+      ],
+      "verbs": [
+        {
+          "base": "enslave",
+          "thirdPersonSingular": "enslaves",
+          "pastSimple": "enslaved",
+          "pastParticiple": "enslaved",
+          "presentParticiple": "enslaving",
+          "senses": [
+            {
+              "senseId": "enslave-1",
+              "meaning": "force a person into slavery",
+              "valency": "transitive",
+              "passiveApplicable": true
+            }
+          ]
+        },
+        {
+          "base": "slave",
+          "thirdPersonSingular": "slaves",
+          "pastSimple": "slaved",
+          "pastParticiple": "slaved",
+          "presentParticiple": "slaving",
+          "senses": [
+            {
+              "senseId": "slave-verb-1",
+              "meaning": "work extremely hard",
+              "valency": "intransitive",
+              "passiveApplicable": false,
+              "register": "informal"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "expression": "slave away",
+          "type": "phrasal_verb",
+          "meaning": "work extremely hard for a long time",
+          "example": "He slaved away over the paperwork.",
+          "pattern": "intransitive; figurative"
+        },
+        {
+          "expression": "modern slavery",
+          "type": "noun_collocation",
+          "meaning": "contemporary forms of slavery",
+          "example": "The report examines modern slavery.",
+          "pattern": "adjective + noun"
+        },
+        {
+          "expression": "abolish slavery",
+          "type": "verb_collocation",
+          "meaning": "bring slavery to an end",
+          "example": "Campaigners fought to abolish slavery.",
+          "pattern": "verb + noun"
+        },
+        {
+          "expression": "enslaved person",
+          "type": "adjective_collocation",
+          "meaning": "person subjected to slavery",
+          "example": "The museum tells the story of an enslaved person.",
+          "pattern": "participial adjective + noun"
+        }
+      ],
+      "notes": [
+        "Use person-centred wording such as enslaved person where appropriate; explain historical terminology.",
+        "Do not invent a regular plural of slavery or negative forms simply to fill a slot."
+      ]
+    },
+    {
+      "familyId": "wf-fam-read",
+      "base": "read",
+      "status": "draft illustrative lexical inventory; teacher review required",
+      "nouns": [
+        {
+          "form": "reader",
+          "plural": "readers",
+          "types": [
+            "person_or_living_being"
+          ],
+          "countability": "countable",
+          "meaning": "a person who reads"
+        },
+        {
+          "form": "reading",
+          "plural": "readings",
+          "types": [
+            "abstract",
+            "event"
+          ],
+          "countability": "both_sense_dependent",
+          "meaning": "the activity of reading, an interpretation, a reading event or measurement"
+        },
+        {
+          "form": "readership",
+          "plural": null,
+          "types": [
+            "collective",
+            "abstract"
+          ],
+          "countability": "usually_uncountable",
+          "meaning": "the people who read a publication"
+        },
+        {
+          "form": "readability",
+          "plural": null,
+          "types": [
+            "abstract"
+          ],
+          "countability": "uncountable",
+          "meaning": "how easily a text can be read"
+        },
+        {
+          "form": "rereading",
+          "plural": "rereadings",
+          "types": [
+            "abstract",
+            "event"
+          ],
+          "countability": "both_sense_dependent",
+          "meaning": "the act of reading again or a fresh interpretation"
+        }
+      ],
+      "lexicalForms": [
+        {
+          "form": "readable",
+          "pos": "adjective",
+          "meaning": "easy or possible to read"
+        },
+        {
+          "form": "unreadable",
+          "pos": "adjective",
+          "meaning": "too difficult or impossible to read"
+        },
+        {
+          "form": "unread",
+          "pos": "adjective",
+          "meaning": "not yet read"
+        },
+        {
+          "form": "well-read",
+          "pos": "adjective",
+          "meaning": "having read widely"
+        },
+        {
+          "form": "readably",
+          "pos": "adverb",
+          "meaning": "in a readable way"
+        }
+      ],
+      "verbs": [
+        {
+          "base": "read",
+          "thirdPersonSingular": "reads",
+          "pastSimple": "read",
+          "pastParticiple": "read",
+          "presentParticiple": "reading",
+          "senses": [
+            {
+              "senseId": "read-1",
+              "meaning": "interpret written material",
+              "valency": "transitive",
+              "passiveApplicable": true
+            },
+            {
+              "senseId": "read-2",
+              "meaning": "engage in reading",
+              "valency": "intransitive",
+              "passiveApplicable": false
+            }
+          ]
+        },
+        {
+          "base": "reread",
+          "thirdPersonSingular": "rereads",
+          "pastSimple": "reread",
+          "pastParticiple": "reread",
+          "presentParticiple": "rereading",
+          "senses": [
+            {
+              "senseId": "reread-1",
+              "meaning": "read again",
+              "valency": "transitive",
+              "passiveApplicable": true
+            }
+          ]
+        },
+        {
+          "base": "misread",
+          "thirdPersonSingular": "misreads",
+          "pastSimple": "misread",
+          "pastParticiple": "misread",
+          "presentParticiple": "misreading",
+          "senses": [
+            {
+              "senseId": "misread-1",
+              "meaning": "read or interpret incorrectly",
+              "valency": "transitive",
+              "passiveApplicable": true
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "expression": "read on",
+          "type": "phrasal_verb",
+          "meaning": "continue reading",
+          "example": "Read on to find out what happened.",
+          "pattern": "intransitive"
+        },
+        {
+          "expression": "read about",
+          "type": "prepositional_verb",
+          "meaning": "obtain information by reading about a subject",
+          "example": "She read about the discovery.",
+          "pattern": "read about + topic"
+        },
+        {
+          "expression": "read over",
+          "type": "phrasal_verb",
+          "meaning": "read something to check it",
+          "example": "Please read the report over.",
+          "pattern": "separable; read it over"
+        },
+        {
+          "expression": "read through",
+          "type": "phrasal_verb",
+          "meaning": "read from beginning to end",
+          "example": "He read through the instructions.",
+          "pattern": "read through + object"
+        },
+        {
+          "expression": "read up on",
+          "type": "phrasal_prepositional_verb",
+          "meaning": "study a topic by reading",
+          "example": "I read up on the history of the city.",
+          "pattern": "read up on + topic"
+        },
+        {
+          "expression": "read between the lines",
+          "type": "idiom",
+          "meaning": "infer an unstated meaning",
+          "example": "You need to read between the lines.",
+          "pattern": "fixed idiom"
+        },
+        {
+          "expression": "read aloud",
+          "type": "verb_collocation",
+          "meaning": "read using the voice",
+          "example": "The teacher read the story aloud.",
+          "pattern": "verb + adverb"
+        }
+      ],
+      "notes": [
+        "Present read /riːd/, past and past participle read /red/; record pronunciation per function.",
+        "Phrasal/prepositional constructions require their own valency and sense; do not generate passives indiscriminately."
+      ]
+    },
+    {
+      "familyId": "wf-fam-life-live",
+      "base": "live",
+      "status": "draft illustrative lexical inventory; teacher review required",
+      "nouns": [
+        {
+          "form": "life",
+          "plural": "lives",
+          "types": [
+            "abstract",
+            "conceptual"
+          ],
+          "countability": "both_sense_dependent",
+          "meaning": "the state of being alive or an individual existence"
+        },
+        {
+          "form": "living",
+          "plural": null,
+          "types": [
+            "abstract"
+          ],
+          "countability": "usually_uncountable",
+          "meaning": "the means of supporting oneself, often in make a living"
+        },
+        {
+          "form": "livelihood",
+          "plural": "livelihoods",
+          "types": [
+            "abstract"
+          ],
+          "countability": "countable",
+          "meaning": "a means of earning a living"
+        },
+        {
+          "form": "liveliness",
+          "plural": null,
+          "types": [
+            "abstract"
+          ],
+          "countability": "uncountable",
+          "meaning": "energy and animation"
+        },
+        {
+          "form": "lifetime",
+          "plural": "lifetimes",
+          "types": [
+            "abstract"
+          ],
+          "countability": "countable",
+          "meaning": "the duration of a life"
+        }
+      ],
+      "lexicalForms": [
+        {
+          "form": "alive",
+          "pos": "adjective",
+          "meaning": "not dead",
+          "syntax": "usually predicative"
+        },
+        {
+          "form": "live",
+          "pos": "adjective",
+          "meaning": "happening in real time; living",
+          "pronunciation": "/laɪv/"
+        },
+        {
+          "form": "live",
+          "pos": "adverb",
+          "meaning": "as it happens",
+          "pronunciation": "/laɪv/"
+        },
+        {
+          "form": "living",
+          "pos": "adjective",
+          "meaning": "alive or currently existing"
+        },
+        {
+          "form": "lively",
+          "pos": "adjective",
+          "meaning": "full of energy"
+        },
+        {
+          "form": "livable",
+          "pos": "adjective",
+          "meaning": "suitable for living in",
+          "variants": [
+            "liveable"
+          ]
+        },
+        {
+          "form": "unlivable",
+          "pos": "adjective",
+          "meaning": "not suitable for living in",
+          "variants": [
+            "unliveable"
+          ]
+        },
+        {
+          "form": "lifeless",
+          "pos": "adjective",
+          "meaning": "without life or energy"
+        },
+        {
+          "form": "lifelong",
+          "pos": "adjective",
+          "meaning": "lasting throughout life"
+        },
+        {
+          "form": "livelier",
+          "pos": "adjective",
+          "meaning": "comparative of lively"
+        },
+        {
+          "form": "liveliest",
+          "pos": "adjective",
+          "meaning": "superlative of lively"
+        }
+      ],
+      "verbs": [
+        {
+          "base": "live",
+          "thirdPersonSingular": "lives",
+          "pastSimple": "lived",
+          "pastParticiple": "lived",
+          "presentParticiple": "living",
+          "senses": [
+            {
+              "senseId": "live-1",
+              "meaning": "be alive or reside somewhere",
+              "valency": "intransitive",
+              "passiveApplicable": false
+            },
+            {
+              "senseId": "live-2",
+              "meaning": "experience or lead a particular kind of life",
+              "valency": "transitive_restricted",
+              "passiveApplicable": true,
+              "note": "A life well lived; the ordinary reside sense has no direct passive."
+            }
+          ]
+        },
+        {
+          "base": "outlive",
+          "thirdPersonSingular": "outlives",
+          "pastSimple": "outlived",
+          "pastParticiple": "outlived",
+          "presentParticiple": "outliving",
+          "senses": [
+            {
+              "senseId": "outlive-1",
+              "meaning": "live longer than someone or something",
+              "valency": "transitive",
+              "passiveApplicable": true
+            }
+          ]
+        },
+        {
+          "base": "relive",
+          "thirdPersonSingular": "relives",
+          "pastSimple": "relived",
+          "pastParticiple": "relived",
+          "presentParticiple": "reliving",
+          "senses": [
+            {
+              "senseId": "relive-1",
+              "meaning": "experience again in memory",
+              "valency": "transitive",
+              "passiveApplicable": true
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "expression": "live up to",
+          "type": "phrasal_prepositional_verb",
+          "meaning": "meet expectations or standards",
+          "example": "The film lived up to our expectations.",
+          "pattern": "live up to + noun phrase"
+        },
+        {
+          "expression": "live on",
+          "type": "prepositional_verb",
+          "meaning": "subsist on a resource",
+          "example": "They lived on a small income.",
+          "pattern": "live on + resource"
+        },
+        {
+          "expression": "live on",
+          "type": "phrasal_verb",
+          "meaning": "continue to exist",
+          "example": "Her memory lives on.",
+          "pattern": "intransitive"
+        },
+        {
+          "expression": "live off",
+          "type": "prepositional_verb",
+          "meaning": "depend on a resource or person",
+          "example": "He lived off his savings.",
+          "pattern": "live off + resource"
+        },
+        {
+          "expression": "live through",
+          "type": "prepositional_verb",
+          "meaning": "experience and survive a period",
+          "example": "She lived through a difficult period.",
+          "pattern": "live through + event"
+        },
+        {
+          "expression": "live with",
+          "type": "prepositional_verb",
+          "meaning": "accept or tolerate",
+          "example": "We have to live with the decision.",
+          "pattern": "live with + noun phrase"
+        },
+        {
+          "expression": "live for",
+          "type": "prepositional_verb",
+          "meaning": "regard something as a main source of purpose",
+          "example": "He lives for music.",
+          "pattern": "live for + noun phrase"
+        },
+        {
+          "expression": "live down",
+          "type": "phrasal_verb",
+          "meaning": "overcome embarrassment over time",
+          "example": "She never lived it down.",
+          "pattern": "separable; live it down"
+        },
+        {
+          "expression": "make a living",
+          "type": "fixed_expression",
+          "meaning": "earn enough money to support oneself",
+          "example": "They make a living as artists.",
+          "pattern": "make + a living"
+        },
+        {
+          "expression": "live and learn",
+          "type": "idiom",
+          "meaning": "learn from experience",
+          "example": "Well, you live and learn.",
+          "pattern": "fixed idiom"
+        }
+      ],
+      "notes": [
+        "LIVE verb /lɪv/ and LIVE adjective/adverb /laɪv/ are different grammatical entries.",
+        "Lively is an adjective, not a regular -ly adverb.",
+        "Inflect each expression's verb while preserving its particle/preposition and object-placement rule."
+      ]
+    }
+  ],
+  "nonfiniteReadExamples": [
+    {
+      "functionId": "gerund_subject",
+      "example": "Reading widely can expand your vocabulary."
+    },
+    {
+      "functionId": "gerund_object",
+      "example": "She enjoys reading historical novels."
+    },
+    {
+      "functionId": "gerund_after_preposition",
+      "example": "He learned a lot by reading the original documents."
+    },
+    {
+      "functionId": "passive_gerund",
+      "example": "The author dislikes being read out of context."
+    },
+    {
+      "functionId": "perfect_gerund",
+      "example": "He denied having read the confidential letter."
+    },
+    {
+      "functionId": "perfect_passive_gerund",
+      "example": "The manuscript shows signs of having been read repeatedly."
+    },
+    {
+      "functionId": "present_participle_progressive",
+      "example": "She is reading the report."
+    },
+    {
+      "functionId": "present_participle_clause",
+      "example": "Reading the note, she realised that something was wrong."
+    },
+    {
+      "functionId": "present_participle_modifier",
+      "example": "The student reading by the window looked up."
+    },
+    {
+      "functionId": "past_participle_perfect",
+      "example": "She has read the report."
+    },
+    {
+      "functionId": "past_participle_passive",
+      "example": "The report was read aloud."
+    },
+    {
+      "functionId": "past_participle_clause",
+      "example": "Read aloud, the poem sounds very different."
+    },
+    {
+      "functionId": "past_participle_modifier",
+      "example": "The documents read in class are available online."
+    },
+    {
+      "functionId": "perfect_participle_clause",
+      "example": "Having read the report, she prepared her questions."
+    },
+    {
+      "functionId": "perfect_passive_participle_clause",
+      "example": "Having been read aloud, the poem was discussed in detail."
+    },
+    {
+      "functionId": "passive_being_participle_clause",
+      "example": "The passage being read aloud is from the final chapter."
+    }
+  ],
+  "recordTemplate": {
+    "familyId": "stable_id",
+    "lemmaId": "stable_id",
+    "senseId": "stable_id",
+    "surfaceForm": "...",
+    "partOfSpeech": "...",
+    "semanticTags": [],
+    "countability": "sense_specific_or_not_applicable",
+    "number": "...",
+    "polarity": "lexical_or_syntactic",
+    "grammaticalFunction": "...",
+    "tenseAspect": "...",
+    "voice": "...",
+    "syntaxPattern": "...",
+    "variants": [],
+    "pronunciation": "...",
+    "register": "...",
+    "definition": "...",
+    "sourceEvidence": [],
+    "reviewStatus": "unreviewed",
+    "exercise": {
+      "sentences": [
+        "context",
+        "target gap",
+        "continuation"
+      ],
+      "acceptedAnswers": [],
+      "answerMode": "single_word_or_multiword",
+      "grammar": "...",
+      "explanation": "...",
+      "distractors": []
+    }
+  }
+}

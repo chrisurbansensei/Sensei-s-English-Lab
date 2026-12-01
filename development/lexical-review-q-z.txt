@@ -1,0 +1,65 @@
+# Individual lexical review, first pass. Draft; fields as in lexical-review-a-f.txt. Blank = not certified N/A.
+quick,quicken|quickness:U:A|quick|quickly|quicken||quicker/quickest|quick response; quick to
+raise|raise/raises:C:A (pay sense); raising:U:E|raised||raise|||raise awareness; raise a question
+raised|raising:U:E|raised||raise|||raise funds; raise a family
+range|range/ranges:C:A|ranged||range; arrange (separate sense)|||range from X to Y; wide range of
+read|reader/readers:C:P; reading/readings:B:E/A; readability:U:A; readership:U:A|readable; unread; well-read|readably|read/read/read; reread/reread/reread; misread/misread/misread|unreadable; unread; misread||read on; read about; read over; read through; read up on; read aloud; read between the lines
+recency,recent|recency:U:A|recent|recently||||recent developments
+recognise,recognize|recognition:U:A|recognisable; recognizable; recognised; recognized||recognise; recognize|unrecognisable; unrecognizable; unrecognised; unrecognized||recognise as; recognise the importance of
+recommend|recommendation/recommendations:C:A|recommended||recommend|||recommend doing; recommend something to someone
+recruit|recruit/recruits:C:P; recruitment:U:E; recruiter/recruiters:C:P|recruited||recruit|||recruit staff; recruitment process
+refer|reference/references:B:A; referral/referrals:C:E; referee/referees:C:P; referent/referents:C:A|referential||refer|||refer to; with reference to
+refuse|refusal/refusals:B:E; refuse:U:K (waste, different pronunciation)|||refuse|||refuse to; refuse an offer
+regard|regard/regards:B:A|regarded; regardless|regardless|regard|disregard||regard as; with regard to; regardless of
+relax,relaxed|relaxation:U:E|relaxed; relaxing||relax|||relax after; deeply relaxed
+remark|remark/remarks:C:A|remarkable|remarkably|remark|unremarkable||remark on; remarkable achievement
+repeat|repetition/repetitions:B:E; repeat/repeats:C:E|repetitive; repeated|repeatedly|repeat|||repeat after; repeat a mistake
+require|requirement/requirements:C:A|required||require|||require someone to; meet requirements
+rise|rise/rises:C:E|rising; risen||rise/rose/risen|||rise to; rise above; rise in prices
+royal|royal/royals:C:P; royalty:U:X; royalty/royalties:C:A (payment sense)|royal|royally||||royal family; royalty payments
+say|saying/sayings:C:A; say:U:A (in have a say)|said||say/said/said|||say so; needless to say; have a say
+secure,secured|security:U:A; security/securities:C:A (financial sense)|secure; secured|securely|secure|insecure; insecurity; insecurely|more/most secure|secure access; secure a job
+self,selfish|self/selves:C:A; selfishness:U:A; selflessness:U:A|selfish; selfless|selfishly; selflessly||unselfish; selfless|more/most selfish|self-interest; selfish behaviour
+serve,served|service/services:B:E; server/servers:C:P/K; servant/servants:C:P; serving/servings:C:K|serviceable; serving||serve|unserviceable||serve as; serve on; customer service
+sight|sight/sights:B:A; sightseeing:U:E; insight/insights:B:A|sighted; sightless||sight|sightless||at first sight; out of sight; insight into
+significant|significance:U:A|significant|significantly|signify|insignificant; insignificance; insignificantly|more/most significant|significant difference; signify that
+silent|silence/silences:B:A|silent|silently|silence|||remain silent; in silence
+similar,similarity,similarly|similarity/similarities:B:A|similar|similarly||dissimilar; dissimilarity|more/most similar|similar to; similarities between
+simple|simplicity:U:A; simplification/simplifications:B:E|simple; simplified|simply|simplify||simpler/simplest|keep it simple; simplify a process
+sincere|sincerity:U:A|sincere|sincerely||insincere; insincerity; insincerely|more/most sincere|sincere apology; sincerely yours
+sleep,slept|sleep:U:E; sleeper/sleepers:C:P/K; sleepiness:U:A|asleep; sleepy; sleepless|sleepily|sleep/slept/slept|sleepless; sleeplessness|sleepier/sleepiest|fall asleep; sleep in; fast asleep
+social|society/societies:B:X; sociability:U:A; socialisation/socialization:U:E|social; sociable; societal|socially|socialise; socialize|antisocial; unsocial; unsociable|more/most sociable|social skills; socialise with
+sole||sole|solely||||sole purpose; solely responsible
+speak,spoke|speech/speeches:B:E; speaker/speakers:C:P/K|spoken; outspoken; speechless||speak/spoke/spoken|speechless; unspoken||speak up; speak out; speak to; speak for
+special,specially|special/specials:C:K; specialist/specialists:C:P; specialisation/specialization:U:E; specialty/specialties:C:A; speciality/specialities:C:A|special; specialised; specialized|specially; especially|specialise; specialize|||specialise in; special attention
+specify|specification/specifications:B:A; specificity:U:A|specific; specified|specifically|specify|unspecified; non-specific||specify a requirement; specific to
+spectacle,spectacular|spectacle/spectacles:C:K; spectacles:plural:K (glasses)|spectacular|spectacularly||||spectacular view; make a spectacle of oneself
+spectator,spectators|spectator/spectators:C:P||||||spectator sport
+start|start/starts:C:E; starter/starters:C:P/K|starting||start; restart|||start out; start off; get started
+strange|stranger/strangers:C:P; strangeness:U:A|strange|strangely|||stranger/strangest|strange to say; complete stranger
+strength,strong|strength/strengths:B:A; strengthening:U:E|strong|strongly|strengthen||stronger/strongest|strongly recommend; strength of; go from strength to strength
+suppose|supposition/suppositions:B:A|supposed|supposedly|suppose|||be supposed to; suppose that
+surprise,surprised|surprise/surprises:B:A|surprised; surprising|surprisingly|surprise|unsurprised; unsurprising; unsurprisingly||to one's surprise; surprised at
+surround|surround/surrounds:C:K; surroundings:plural:K|surrounding; surrounded||surround|||surrounded by; surrounding area
+survey|survey/surveys:C:E; surveyor/surveyors:C:P|surveyed||survey|||carry out a survey; survey respondents
+suspect|suspect/suspects:C:P; suspicion/suspicions:B:A|suspect; suspicious|suspiciously|suspect|||suspect of; under suspicion
+sweep|sweep/sweeps:C:E; sweeper/sweepers:C:P/K|sweeping||sweep/swept/swept|||sweep away; sweep up; sweeping changes
+take|taker/takers:C:P; taking/takings:B:A|taken; taking||take/took/taken; undertake/undertook/undertaken; overtake/overtook/overtaken|||take up; take off; take over; take into account; take part in
+teach|teacher/teachers:C:P; teaching:U:E|teachable; taught||teach/taught/taught; reteach/retaught/retaught|untaught||teach someone to; teach about
+they|||||||they; them; their; theirs; themselves (pronoun paradigm; singular they has themself/themselves)
+think,thought|thought/thoughts:B:A; thinker/thinkers:C:P; thinking:U:A; thoughtfulness:U:A|thoughtful; thoughtless; thinkable|thoughtfully; thoughtlessly|think/thought/thought; rethink/rethought/rethought|thoughtless; unthinkable||think about; think over; think through; think of
+transport|transport:U:A; transportation:U:A; transporter/transporters:C:K|transportable||transport|||public transport; transport to
+true|truth/truths:B:A; truthfulness:U:A|true; truthful|truly; truthfully||untrue; untruth; untruthful; untruthfully|truer/truest|come true; tell the truth; true to
+trust|trust:U:A; trust/trusts:C:K (organisation); trustworthiness:U:A|trusting; trustworthy; trustable|trustingly|trust; distrust; mistrust|untrustworthy; distrust; mistrust||trust in; build trust
+twenty|twenty/twenties:C:A; twentieth/twentieths:C:A|twenty; twentieth|||||in one's twenties; twentieth century
+two|two/twos:C:A; second/seconds:C:A|two; second|twice||||twice a day; twofold; second place (related number forms)
+universities,university|university/universities:C:K|university (attributive noun)|||||university degree; at university; university student
+unusual,usual|usualness:U:A|usual; unusual|usually; unusually||unusual; unusually|more/most unusual|as usual; unusual for
+use|use/uses:B:E; user/users:C:P; usage/usages:B:A; usefulness:U:A|useful; useless; usable; useable; used|usefully; uselessly|use; reuse; misuse|useless; unusable; unused; misuse|more/most useful|make use of; used to; be used to
+vacant|vacancy/vacancies:C:A|vacant|vacantly|vacate|||vacant position; job vacancy
+voluntary,volunteer|volunteer/volunteers:C:P; volunteering:U:E|voluntary|voluntarily|volunteer|involuntary; involuntarily||volunteer for; volunteer to
+walk|walk/walks:C:E; walker/walkers:C:P|walking||walk|||walk away; walk through; go for a walk
+weigh|weight/weights:B:A/K; weighing:U:E|weighty; weighted||weigh; weight; outweigh|underweight; overweight; weightless||weigh up; weigh against; lose weight
+worth,worthy|worth:U:A; worthiness:U:A|worth; worthy; worthless|worthily||worthless; unworthy|worthier/worthiest; more/most worthy|worth doing; worthy of; worth the effort
+write|writer/writers:C:P; writing/writings:B:E/K|written; writable; writeable||write/wrote/written; rewrite/rewrote/rewritten|unwritten||write down; write up; write about
+you|||||||you; your; yours; yourself; yourselves (pronoun paradigm)

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "2.0-draft",
+  "totals": {
+    "groups": 276,
+    "sourceHeadwords": 395,
+    "nouns": 804,
+    "adjectives": 881,
+    "adverbs": 285,
+    "verbs": 383,
+    "verbSenseRecords": 474,
+    "negativeForms": 366,
+    "comparisons": 100,
+    "expressions": 1540,
+    "familyFormOccurrences": 3626,
+    "uniqueSurfaceForms": 3618,
+    "examTargets": 320,
+    "examAnswerOccurrences": 346,
+    "legacyReconciliation": 69
+  },
+  "unannotatedVerbLemmas": [
+    "deform"
+  ],
+  "excludedPassive": [
+    "present_perfect_progressive",
+    "past_perfect_progressive",
+    "future_progressive",
+    "future_perfect_progressive"
+  ],
+  "status": "Expanded lexical draft; dictionary-level exhaustiveness, sense/context review and integration are not certified."
+}

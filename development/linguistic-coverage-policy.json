@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "status": "binding development requirement; implementation incomplete",
   "scope": "Every existing Dojo base word and every official B1/B2 exam prompt, plus explicitly requested new lemmas; link prompts to reviewed canonical families without conflating synonyms or unrelated homographs.",
   "coverageUnit": "family_id + lemma_id + sense_id + surface_form + grammatical_function + syntax_pattern + level",
@@ -113,11 +113,28 @@
     ],
     "constraints": [
       "Check transitivity and sense for passive.",
-      "Mark awkward or rare passive perfect progressives and future progressive passive as recognition-only or excluded from routine production.",
+      "Exclude the four exceptionally uncommon passive tense/aspect combinations entirely from student training and coverage requirements.",
       "Do not force progressive on stative senses.",
       "Auxiliary agreement, irregular verbs and contractions must be handled correctly.",
       "Distinguish negative lexical derivation from syntactic negation."
-    ]
+    ],
+    "passiveProductionTenseAspect": [
+      "present_simple",
+      "present_progressive",
+      "present_perfect",
+      "past_simple",
+      "past_progressive",
+      "past_perfect",
+      "future_simple",
+      "future_perfect"
+    ],
+    "excludedPassiveTenseAspect": [
+      "present_perfect_progressive",
+      "past_perfect_progressive",
+      "future_progressive",
+      "future_perfect_progressive"
+    ],
+    "exclusionRule": "Explicitly excluded from Complete, passive practice, question generation, study displays and required coverage denominator; retain exclusion metadata only. Intransitive or unsuitable senses also excluded; all 12 active tense/aspect combinations remain eligible subject to natural usage."
   },
   "nonfinite": [
     "bare_infinitive",
@@ -203,5 +220,28 @@
       "study and training availability",
       "mobile and desktop regression"
     ]
+  },
+  "studentCategories": [
+    "Complete",
+    "Nouns",
+    "Adjectives",
+    "Comparison",
+    "Adverbs",
+    "Negative forms",
+    "Irregular verbs",
+    "All tenses – active voice",
+    "All tenses – passive voice",
+    "Gerunds",
+    "Participles and participle clauses",
+    "Infinitive constructions",
+    "Phrasal verbs",
+    "Collocations",
+    "Idioms and fixed expressions",
+    "Matura Word Formation B1/B2"
+  ],
+  "studentCategoryRules": {
+    "Complete": "All eligible targets in the selected pool; preserve existing round sizes and filters. Detailed noun classifications are internal metadata, not extra menu choices.",
+    "Comparison": "Comparatives and superlatives, including more/most and irregular forms.",
+    "IrregularVerbs": "Irregular principal parts, including irregular variants; do not confuse homographs."
   }
 }

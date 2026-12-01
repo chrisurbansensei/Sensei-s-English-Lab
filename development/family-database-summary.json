@@ -1,30 +1,28 @@
 {
-  "schemaVersion": "2.0-draft",
+  "schemaVersion": "2.1-draft",
   "totals": {
     "groups": 276,
     "sourceHeadwords": 395,
-    "nouns": 804,
-    "adjectives": 881,
-    "adverbs": 285,
-    "verbs": 383,
-    "verbSenseRecords": 474,
+    "nouns": 816,
+    "adjectives": 882,
+    "adverbs": 292,
+    "verbs": 385,
+    "verbSenseRecords": 477,
     "negativeForms": 366,
     "comparisons": 100,
     "expressions": 1540,
-    "familyFormOccurrences": 3626,
-    "uniqueSurfaceForms": 3618,
+    "uniqueSurfaceForms": 3660,
     "examTargets": 320,
     "examAnswerOccurrences": 346,
-    "legacyReconciliation": 69
+    "legacyReconciliationOutstanding": 0,
+    "legacyLinked": 30,
+    "legacyExtension": 8
   },
-  "unannotatedVerbLemmas": [
-    "deform"
-  ],
   "excludedPassive": [
     "present_perfect_progressive",
     "past_perfect_progressive",
     "future_progressive",
     "future_perfect_progressive"
   ],
-  "status": "Expanded lexical draft; dictionary-level exhaustiveness, sense/context review and integration are not certified."
+  "status": "Editorially expanded and structurally reconciled; semantic completeness, contexts and game integration remain unverified."
 }

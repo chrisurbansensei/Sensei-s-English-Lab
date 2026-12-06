@@ -295,7 +295,7 @@ export function validateData(){
  const allowed=new Set(["N","ADJ","ADV","V","E"]);
  const seen=new Set(), familySet=new Set(Object.values(groupMap).flat());
  for(const r of rows){
-   if(r.length!==6||!familySet.has(r[0])||!allowed.has(r[1])||!r[2]||!r[5])throw Error("Bad row: "+r.join("|"));
+   if(r.length!==(r[1]==="E"?5:6)||!familySet.has(r[0])||!allowed.has(r[1])||!r[2]||!r.at(-1))throw Error("Bad row: "+r.join("|"));
    const k=r.slice(0,3).join("|"); if(seen.has(k))throw Error("Duplicate row: "+k);seen.add(k);
    if(r[1]==="V"&&r[3].split(",").length!==4)throw Error("Bad principal parts: "+k);
  }

@@ -1,0 +1,117 @@
+# Individual lexical review, first pass. Draft for teacher review; not a live game data file.
+# Fields: source headwords | common nouns (C=countable, U=uncountable, B=both by sense; P=person; A=abstract; K=concrete; E=event; X=concept) | adjectives | adverbs | verbs (irregular principal parts base/past/participle) | negative forms | comparison | selected phrases
+# Blank fields mean not yet reviewed/not selected, not certified N/A. Keep inflected aliases as original exam prompts. Homographs and distinct senses require separate records.
+able,ably,capable,capability,capably|ability/abilities:B:A; disability/disabilities:B:A; capability/capabilities:B:A|able; capable; disabled|ably; capably|enable; disable|unable; incapable; inability; incapability|more/most able; more/most capable|able to; capable of; enable someone to
+academy|academy/academies:C:K; academic/academics:C:P; academia:U:X|academic|academically||||academic achievement
+accept|acceptance:U:A; acceptability:U:A|acceptable; accepted|acceptably|accept|unacceptable; unacceptably; non-acceptance|more/most acceptable|accept responsibility; accept an offer
+accompany|accompaniment/accompaniments:B:K; accompanist/accompanists:C:P|accompanied||accompany|unaccompanied||accompany someone; accompanied by
+accurate|accuracy:U:A; inaccuracy/inaccuracies:B:A|accurate|accurately||inaccurate; inaccurately|more/most accurate|accurate information
+acknowledge|acknowledgement/acknowledgements:B:A; acknowledgment/acknowledgments:B:A|acknowledged||acknowledge|||acknowledge a mistake; acknowledge receipt
+active|activity/activities:B:E; action/actions:B:E; act/acts:C:E; actor/actors:C:P; activism:U:X; activist/activists:C:P|active; actionable|actively|act; activate|inactive; inactivity; deactivate|more/most active|take action; actively involved
+add|addition/additions:B:A; additive/additives:C:K|additional; additive|additionally|add|||in addition to; add up; add to
+admire|admiration:U:A; admirer/admirers:C:P|admirable; admiring|admirably; admiringly|admire|||admire someone for
+admit|admission/admissions:B:E; admittance:U:A|admissible; admitted|admittedly|admit|inadmissible||admit to doing; gain admission
+adult,adults|adult/adults:C:P; adulthood:U:X|adult|||||adult life
+advice,advise|advice:U:A; adviser/advisers:C:P; advisor/advisors:C:P; advisory/advisories:C:K|advisable; advisory||advise|inadvisable||advise someone to; take advice; advise against
+affect|affect:U:A (psychology); affection/affections:B:A|affectionate; affected; affective|affectionately|affect|unaffected||affect a decision; show affection; distinguish effect
+agree,agreed|agreement/agreements:B:A|agreeable; agreed|agreeably|agree|disagree; disagreement; disagreeable||agree with; agree on; agree to
+annual|annual/annuals:C:K|annual|annually||||annual report; on an annual basis
+anthropology|anthropology:U:X; anthropologist/anthropologists:C:P|anthropological|anthropologically||||cultural anthropology
+apply|application/applications:B:E; applicant/applicants:C:P; appliance/appliances:C:K|applicable; applied||apply|inapplicable||apply for; apply to; practical application
+appropriate,appropriated|appropriateness:U:A; appropriation/appropriations:B:E|appropriate|appropriately|appropriate (take possession of)|inappropriate; inappropriately; misappropriate|more/most appropriate|appropriate for; appropriate funds
+arrange|arrangement/arrangements:B:A; arranger/arrangers:C:P|arranged||arrange; rearrange|||make arrangements; arrange for
+arrive|arrival/arrivals:B:E|||arrive|||arrive at; arrive in
+assign,assigns|assignment/assignments:C:K; assignee/assignees:C:P|assigned||assign; reassign|unassigned||assign a task; assignment to
+assist|assistance:U:A; assistant/assistants:C:P|assistant; assisted||assist|unassisted||assist with; provide assistance
+associate|association/associations:B:A; associate/associates:C:P|associated; associative||associate|dissociate; disassociate; unassociated||associate with
+assume,assumed|assumption/assumptions:C:A|assumed||assume|||make an assumption; assume responsibility
+assure|assurance/assurances:B:A|assured; reassuring|reassuringly|assure; reassure|||assure someone that; quality assurance
+attach,detach|attachment/attachments:B:K; detachment/detachments:B:A|attached; detachable; detached||attach; detach|unattached||attach to; emotional attachment
+available|availability:U:A|available|||unavailable; unavailability|more/most available|available to; available for
+awake,awoke|awakening/awakenings:B:E|awake; awakened||awake/awoke/awoken; awaken; wake/woke/woken|||be wide awake; wake up
+aware,unaware|awareness:U:A|aware|||unaware; unawareness|more/most aware|aware of; raise awareness
+backpack|backpack/backpacks:C:K; backpacker/backpackers:C:P|||backpack|||go backpacking
+be,became,become|being/beings:C:P; being:U:X|being (participle)||be/was-were/been; become/became/become|||become aware; be about to
+behaviour,behaviors|behaviour/behaviours:B:A; behavior/behaviors:B:A; misbehaviour:U:A; misbehavior:U:A|well-behaved; badly behaved||behave; misbehave|misbehaviour; misbehavior||behave oneself; behaviour towards
+believe|belief/beliefs:B:A; believer/believers:C:P; disbelief:U:A|believable; believing|believably|believe|disbelieve; unbelievable; unbelievably; disbelief||believe in; beyond belief
+benefit|benefit/benefits:B:A; beneficiary/beneficiaries:C:P|beneficial|beneficially|benefit|||benefit from; for the benefit of
+big,bigger||big||||bigger/biggest|a big deal; big difference
+bring||||bring/brought/brought|||bring about; bring up; bring back
+call,calls|call/calls:C:E; caller/callers:C:P; recall:U:A|callable; recalled||call; recall|||call off; call for; call back
+care,cared,careful|care:U:A; carer/carers:C:P; caregiver/caregivers:C:P; carefulness:U:A|careful; caring; carefree|carefully|care|careless; carelessly; carelessness; uncaring|more/most careful|take care of; care about; care for
+carry|carrier/carriers:C:P/K; carriage/carriages:B:K|carried||carry|||carry on; carry out; carry over
+certainty,uncertainty,sure|certainty/certainties:B:A; uncertainty/uncertainties:B:A|certain; sure|certainly; surely||uncertain; unsure; uncertainty; uncertainly|more/most certain; surer/surest|make sure; for certain
+challenge,challenged|challenge/challenges:C:E; challenger/challengers:C:P|challenging; challenged||challenge|unchallenged|more/most challenging|rise to the challenge; challenge an assumption
+child,childish|child/children:C:P; childhood:U:X|childish; childlike|childishly||childlessness; childless|more/most childish|in childhood; childlike curiosity
+choice,choose|choice/choices:B:A; chooser/choosers:C:P|chosen||choose/chose/chosen|||choose between; make a choice
+clear|clearance/clearances:B:A; clarity:U:A|clear|clearly|clear|unclear; unclearly|clearer/clearest|clear up; make clear
+climb|climb/climbs:C:E; climber/climbers:C:P|climbing||climb|||climb up; go climbing
+close,closed|closure/closures:B:E; closeness:U:A|close; closed|closely; close|close; enclose; disclose|unclosed|closer/closest|close down; close to; close a deal
+collect,collects|collection/collections:B:K; collector/collectors:C:P; collectible/collectibles:C:K|collective; collectible; collectable|collectively|collect|uncollected||collect data; collection of
+come,came|coming/comings:B:E|upcoming; forthcoming||come/came/come|||come across; come up with; come about
+commit,commits|commitment/commitments:B:A|committed||commit|uncommitted||commit to; commit a crime
+committee,committees|committee/committees:C:P (collective)||||||committee member; serve on a committee
+common|commonality/commonalities:B:A|common|commonly||uncommon; uncommonly|commoner/commonest; more/most common|in common; common ground
+compensate|compensation:U:A|compensatory; compensated||compensate|uncompensated||compensate for; financial compensation
+competition|competition/competitions:B:E; competitor/competitors:C:P; competitiveness:U:A|competitive|competitively|compete|uncompetitive; non-competitive|more/most competitive|compete with; compete for; in competition with
+complete|completion:U:E; completeness:U:A|complete|completely|complete|incomplete; incompletely; incompleteness||complete a task; complete with
+consistent,consisting|consistency/consistencies:B:A|consistent|consistently|consist|inconsistent; inconsistently; inconsistency|more/most consistent|consistent with; consist of
+corporate,corporately|corporation/corporations:C:K|corporate|corporately|incorporate|||corporate responsibility; incorporate into
+courage|courage:U:A; encouragement/encouragements:B:A; discouragement:U:A|courageous; encouraging|courageously; encouragingly|encourage; discourage|discourage; discouraging; discouragement|more/most courageous|encourage someone to; take courage
+create,created|creation/creations:B:K; creativity:U:A; creator/creators:C:P|creative|creatively|create; recreate|uncreative|more/most creative|create opportunities; creative thinking
+dead,died|death/deaths:B:E; deadness:U:A|dead; deadly; dying||die/died/died|||deadly disease; die out; die of
+decide,decision|decision/decisions:C:A; decisiveness:U:A|decisive; decided|decisively; decidedly|decide|indecisive; indecision; undecided|more/most decisive|make a decision; decide on
+delight|delight/delights:B:A|delighted; delightful|delightfully|delight|||take delight in; delighted with
+depend,depends|dependence:U:A; dependency/dependencies:B:A; dependant/dependants:C:P; dependent/dependents:C:P|dependent; dependable; independent|dependently; independently|depend|independent; independence; undependable|more/most dependent|depend on; dependent on
+desire,desired|desire/desires:B:A|desirable; desired|desirably|desire|undesirable; undesired; undesirably|more/most desirable|a desire for; desirable outcome
+despair,desperate|despair:U:A; desperation:U:A|desperate; despairing|desperately; despairingly|despair|||despair of; in despair; desperate for
+determine|determination/determinations:B:A; determinant/determinants:C:A|determined; determinate||determine|undetermined; indeterminate|more/most determined|determine whether; determined to
+differ,differs|difference/differences:B:A|different; differing|differently|differ|indifferent; indifference (distinct sense)||differ from; different from
+direct|direction/directions:B:A; director/directors:C:P; directive/directives:C:K|direct; directional|directly|direct; redirect|indirect; indirectly; misdirect|more/most direct|direct attention to; in the direction of
+distance,distant|distance/distances:B:A|distant|distantly|distance||more/most distant|at a distance; distance oneself from
+disturb|disturbance/disturbances:B:E|disturbed; disturbing|disturbingly|disturb|undisturbed||disturb the peace; deeply disturbed
+do|doing/doings:B:E; doer/doers:C:P|doable||do/did/done; undo/undid/undone; redo/redid/redone|undo; undone||do without; do away with; do one's best
+dominant,dominate|dominance:U:A; domination:U:X|dominant; dominating|dominantly|dominate|||dominate the market; dominant position
+donate,donors|donation/donations:B:K; donor/donors:C:P|||donate|||donate to; blood donor
+draw|draw/draws:C:E; drawing/drawings:B:K; drawer/drawers:C:K (distinct senses)|drawn||draw/drew/drawn; redraw/redrew/redrawn|||draw up; draw on; draw a conclusion
+due|dues:plural:A|due|duly||unduly||due to; in due course
+duty|duty/duties:B:A|dutiful|dutifully||||on duty; duty to
+easy|ease:U:A|easy|easily|ease|uneasy; uneasily; unease|easier/easiest|at ease; take it easy
+effect|effect/effects:B:A; effectiveness:U:A|effective|effectively|effect|ineffective; ineffectively; ineffectiveness|more/most effective|take effect; have an effect on; distinguish affect
+emotion|emotion/emotions:B:A; emotionality:U:A|emotional|emotionally||emotionless; unemotional|more/most emotional|emotional response; express emotions
+employ|employment:U:A; employer/employers:C:P; employee/employees:C:P|employed; employable||employ|unemployed; unemployment; unemployable||employ someone; employment opportunities
+end|end/ends:C:A; ending/endings:C:E|endless|endlessly|end|unending; endlessness||end up; put an end to
+engage|engagement/engagements:B:E|engaged; engaging|engagingly|engage|disengage; disengaged|more/most engaging|engage in; engaged with
+engineer|engineer/engineers:C:P; engineering:U:X|engineered||engineer|||engineering degree; civil engineer
+enslave,slave,slavery|slave/slaves:C:P; slavery:U:X; enslavement:U:E; enslaver/enslavers:C:P; slaveholder/slaveholders:C:P|enslaved; slaveholding||enslave; slave|||abolish slavery; slave away; enslaved person
+entertain|entertainment/entertainments:B:E; entertainer/entertainers:C:P|entertaining; entertained|entertainingly|entertain||more/most entertaining|entertain guests; entertainment industry
+enthusiasm,enthusiastic|enthusiasm:U:A; enthusiast/enthusiasts:C:P|enthusiastic|enthusiastically||unenthusiastic; unenthusiastically|more/most enthusiastic|enthusiastic about; show enthusiasm
+equal|equality:U:X; equal/equals:C:P; inequality/inequalities:B:A|equal|equally|equal; equalise; equalize|unequal; unequally; inequality||equal to; equal opportunities
+essence,essential|essence/essences:B:A; essential/essentials:C:K|essential|essentially||non-essential; inessential||essential to; in essence
+estimate|estimate/estimates:C:A; estimation/estimations:B:A|estimated||estimate|overestimate; underestimate||estimate the cost; rough estimate
+evidence,evident|evidence:U:A|evident; evidential|evidently|evidence|||evidence of; make evident
+exaggerate,exaggerated|exaggeration/exaggerations:B:A|exaggerated||exaggerate|||exaggerate the importance
+except|exception/exceptions:C:A|exceptional|exceptionally|except|unexceptional||with the exception of; except for
+exclude|exclusion/exclusions:B:E|exclusive; excluded|exclusively|exclude|||exclude from; exclusive to
+execute|execution/executions:B:E; executive/executives:C:P; executor/executors:C:P|executive||execute|||execute a plan; chief executive
+expect|expectation/expectations:B:A|expected; expectant|expectantly|expect|unexpected; unexpectedly||live up to expectations; expect to
+expense|expense/expenses:B:A|expensive|expensively||inexpensive; inexpensively|more/most expensive|at the expense of; travel expenses
+expose,exposed|exposure:U:A|exposed||expose|unexposed||expose to; exposure to
+express,expressed|expression/expressions:B:A; expressiveness:U:A|expressive; expressed|expressively; expressly|express|inexpressive; inexpressible|more/most expressive|express an opinion; facial expression
+fall,fell|fall/falls:C:E; downfall/downfalls:C:E|fallen; falling||fall/fell/fallen|||fall behind; fall apart; fall for
+familiar|familiarity:U:A|familiar|familiarly|familiarise; familiarize|unfamiliar; unfamiliarity|more/most familiar|familiar with; familiar to
+far||far|far|||farther/farthest; further/furthest|far from; so far; as far as
+farm|farm/farms:C:K; farmer/farmers:C:P; farming:U:X|farmed||farm|||work on a farm; farm animals
+fast,fasted,faster|fast/fasts:C:E; fasting:U:E|fast|fast|fast (abstain from food, separate sense)||faster/fastest|fast asleep; fast food; break a fast
+favor,favors,favour|favour/favours:B:A; favor/favors:B:A; favourite/favourites:C:K; favorite/favorites:C:K|favourable; favorable; favourite; favorite|favourably; favorably|favour; favor|unfavourable; unfavorable; unfavourably||in favour of; do a favour; favour over
+feel,felt|feeling/feelings:B:A; feel:U:A|felt; feeling||feel/felt/felt|||feel like; feel for; get a feel for
+finance,financial|finance/finances:B:A; financier/financiers:C:P|financial|financially|finance|||financial support; finance a project
+find,finds|find/finds:C:K; finding/findings:C:A|||find/found/found|||find out; find one's way
+flood|flood/floods:C:E; flooding:U:E|flooded||flood|||flood with; flash flood
+fly|flight/flights:B:E; flyer/flyers:C:P/K; flier/fliers:C:P/K; fly/flies:C:K (insect, animate)|flying||fly/flew/flown|||fly over; take flight
+focus|focus/foci/focuses:B:A|focused; focussed||focus|unfocused; unfocussed||focus on; main focus
+forget|forgetfulness:U:A|forgetful; forgettable|forgetfully|forget/forgot/forgotten|unforgettable||never forget; forget about
+form|form/forms:B:K; formation/formations:B:E; formality/formalities:B:A|formal; formative|formally|form; reform; formalise; formalize|informal; informally; deform|more/most formal|form part of; in the form of
+fortune,fortunes|fortune/fortunes:B:A; misfortune/misfortunes:B:E|fortunate|fortunately||unfortunate; unfortunately|more/most fortunate|make a fortune
+fresh|freshness:U:A|fresh|freshly|freshen||fresher/freshest|fresh start; freshen up
+friend,friends,friendship|friend/friends:C:P; friendship/friendships:B:A; friendliness:U:A|friendly||befriend|unfriendly; unfriendliness|friendlier/friendliest|make friends; close friendship

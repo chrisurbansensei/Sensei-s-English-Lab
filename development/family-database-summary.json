@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "2.1-draft",
+  "totals": {
+    "groups": 276,
+    "sourceHeadwords": 395,
+    "nouns": 816,
+    "adjectives": 882,
+    "adverbs": 292,
+    "verbs": 385,
+    "verbSenseRecords": 477,
+    "negativeForms": 366,
+    "comparisons": 100,
+    "expressions": 1540,
+    "uniqueSurfaceForms": 3660,
+    "examTargets": 320,
+    "examAnswerOccurrences": 346,
+    "legacyReconciliationOutstanding": 0,
+    "legacyLinked": 30,
+    "legacyExtension": 8
+  },
+  "excludedPassive": [
+    "present_perfect_progressive",
+    "past_perfect_progressive",
+    "future_progressive",
+    "future_perfect_progressive"
+  ],
+  "status": "Editorially expanded and structurally reconciled; semantic completeness, contexts and game integration remain unverified."
+}
